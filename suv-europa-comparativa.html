@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUV premium 4x4 — Búsqueda en Europa (sin Italia) — Andorra</title>
+<style>
+  :root { --bg:#f4f6f9; --surface:#fff; --fg:#14213d; --muted:#5b6779; --border:#d9e0ea; --accent:#0b5fff; --top:#0f7b4f; --mid:#9a6700; --low:#a33a3a; --soft:#eef4ff; --warn:#8a5a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  header { background:linear-gradient(120deg,#12325c,#0b5fff); color:#fff; padding:28px 20px; }
+  header .wrap { max-width:1400px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:clamp(22px,3vw,34px); letter-spacing:-.5px; }
+  header p { margin:0; opacity:.92; max-width:1000px; }
+  main { max-width:1400px; margin:0 auto; padding:20px; display:grid; grid-template-columns:minmax(0,1fr); gap:20px; }
+  section { min-width:0; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 18px 10px; box-shadow:0 1px 3px rgba(20,33,61,.06); }
+  h2 { margin:0 0 12px; font-size:19px; }
+  h3 { margin:16px 0 8px; font-size:16px; }
+  p { margin:0 0 10px; }
+  .muted { color:var(--muted); } .small { font-size:12.5px; }
+  .grid-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:6px 0 14px; }
+  .fact { background:var(--soft); border:1px solid #d6e2ff; border-radius:10px; padding:10px 12px; }
+  .fact b { display:block; font-size:19px; } .fact span { color:var(--muted); font-size:12.5px; }
+  .winner { border:1px solid #9fd3b5; background:#f2fbf6; border-radius:12px; padding:16px; display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:16px; }
+  .winner h3 { margin:0 0 4px; font-size:20px; }
+  .winner .price { font-size:26px; font-weight:800; color:var(--top); }
+  .winner .chips { margin:8px 0; }
+  .winner .why { margin:8px 0 0; padding-left:18px; }
+  .podium { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:12px 0 4px; }
+  .podium .card { border:1px solid var(--border); border-radius:10px; padding:12px; background:#fcfdff; }
+  .podium .card b { display:block; margin-bottom:2px; }
+  .table-wrap { overflow-x:auto; margin:0 -6px 10px; padding:0 6px; }
+  table { width:100%; border-collapse:collapse; font-size:13.3px; }
+  th, td { padding:8px 9px; border-bottom:1px solid var(--border); vertical-align:top; text-align:left; }
+  th { background:#f8fafc; font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); white-space:nowrap; }
+  td.num, th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  td.rank { width:44px; text-align:center; }
+  .badge { display:inline-flex; width:26px; height:26px; align-items:center; justify-content:center; border-radius:50%; color:#fff; font-weight:700; font-size:12px; }
+  .b-top { background:var(--top); } .b-mid { background:var(--mid); } .b-low { background:var(--low); }
+  tr:hover td { background:#fafcff; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  a.strong { font-weight:700; } a.ext::after { content:" ↗"; font-size:.8em; opacity:.65; }
+  .chips { display:flex; flex-wrap:wrap; gap:4px; }
+  .chip { background:#eef2f7; border:1px solid #dbe4ef; border-radius:999px; padding:1px 7px; font-size:11.5px; white-space:nowrap; }
+  .warn { color:var(--warn); font-size:12px; margin-top:3px; }
+  .note { font-size:12.5px; color:var(--muted); }
+  .callout { background:#fff8e6; border:1px solid #f0d58c; border-radius:10px; padding:10px 14px; margin:0 0 12px; font-size:13.5px; }
+  ul { margin:0 0 12px; padding-left:20px; } li { margin-bottom:5px; }
+  footer { max-width:1400px; margin:0 auto; padding:0 20px 30px; color:var(--muted); font-size:12px; }
+  @media (max-width:800px) { main { padding:12px; } section { padding:14px 12px 6px; } .winner { grid-template-columns:1fr; } }
+  .filterbar-wrap { position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 20px 6px; }
+  .filterbar { max-width:1400px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:10px 14px; box-shadow:0 2px 8px rgba(20,33,61,.08); display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; }
+  .filterbar label { font-weight:600; font-size:13px; }
+  .filterbar input[type=range] { flex:1 1 180px; min-width:130px; max-width:300px; accent-color:var(--accent); }
+  .filterbar input[type=number] { width:92px; padding:4px 6px; border:1px solid var(--border); border-radius:6px; font:inherit; font-variant-numeric:tabular-nums; }
+  .filterbar .unit { color:var(--muted); font-size:13px; }
+  .filter-presets { display:flex; flex-wrap:wrap; gap:4px; }
+  .filter-presets button { border:1px solid var(--border); background:#f8fafc; color:var(--fg); border-radius:999px; padding:3px 9px; font:inherit; font-size:12px; cursor:pointer; }
+  .filter-presets button:hover { border-color:var(--accent); color:var(--accent); }
+  .filter-presets button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .filter-summary { flex:1 1 100%; margin:0; font-size:12.5px; color:var(--muted); }
+  .filter-empty { margin:4px 0 12px; font-size:13px; color:var(--warn); }
+  tr[hidden] { display:none !important; }
+  @media (max-width:800px) { .filterbar-wrap { position:static; padding:8px 12px 4px; } .filterbar { padding:8px 10px; gap:6px 10px; } .filterbar input[type=range] { flex-basis:100%; max-width:none; } .filter-presets { flex-wrap:nowrap; overflow-x:auto; max-width:100%; padding-bottom:2px; } .filter-presets button { flex:0 0 auto; } }
+
+  .table-scroll { overflow-x:auto; margin:0 -6px 10px; padding:0 6px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:10px 0 6px; }
+  .card { border:1px solid var(--border); border-radius:10px; padding:12px; background:#fcfdff; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card .tag { display:inline-block; border-radius:999px; padding:1px 8px; font-size:11.5px; font-weight:700; color:#fff; margin-bottom:6px; }
+  .tag-top { background:var(--top); } .tag-mid { background:var(--mid); } .tag-low { background:var(--low); }
+  .callout.ok { background:#f2fbf6; border-color:#9fd3b5; }
+  .callout.bad { background:#fff1f1; border-color:#e3b3b3; }
+  .chip.good { background:#e9f7ef; border-color:#aadcc0; }
+  .chip.warnc { background:#fff1f1; border-color:#e3b3b3; color:#8a1f1f; font-weight:700; }
+  .danger { color:var(--low); font-size:12px; margin-top:3px; }
+  .controls { border:1px solid var(--border); border-radius:10px; padding:10px 12px; margin:0 0 12px; background:#fcfdff; display:grid; gap:8px; }
+  .control-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; }
+  .control-row > strong { font-size:13px; }
+  .btn-group { display:flex; flex-wrap:wrap; gap:4px; }
+  .btn-group button, .reset-btn { border:1px solid var(--border); background:#f8fafc; color:var(--fg); border-radius:999px; padding:3px 9px; font:inherit; font-size:12px; cursor:pointer; }
+  .btn-group button:hover, .reset-btn:hover { border-color:var(--accent); color:var(--accent); }
+  .btn-group button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .controls input[type=range] { flex:1 1 180px; min-width:130px; max-width:280px; accent-color:var(--accent); }
+  .controls input[type=number] { width:92px; padding:4px 6px; border:1px solid var(--border); border-radius:6px; font:inherit; font-variant-numeric:tabular-nums; }
+  .check-group { display:flex; flex-wrap:wrap; gap:4px 12px; }
+  .check-group label { font-size:12.5px; display:inline-flex; align-items:center; gap:4px; cursor:pointer; }
+  .check-group input { accent-color:var(--accent); }
+  .filter-summary { margin:0; font-size:12.5px; color:var(--muted); }
+  .filter-empty { margin:4px 0 12px; font-size:13px; color:var(--warn); }
+  @media (max-width:800px) { .controls input[type=range] { flex-basis:100%; max-width:none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>SUV premium 4x4 — Búsqueda en Europa (sin Italia) para importar a Andorra</h1>
+  <p>XC90 · Q7 · Q8 · X5 · X6 · X7 · Touareg · XC60 · Lexus RX · Highlander · CX-80 · Sin eléctricos · 4x4 + 360° + asientos calefactables · 19/12/2026</p>
+</div></header>
+<div class="filterbar-wrap">
+  <div class="filterbar" role="search" aria-label="Filtro global por precio y kilómetros">
+    <label for="price-max">Precio máx.</label>
+    <input type="range" id="price-range" min="20000" max="90000" step="500" value="90000" aria-label="Precio máximo con deslizador">
+    <input type="number" id="price-max" min="20000" max="90000" step="500" value="90000" inputmode="numeric" aria-label="Precio máximo en euros"> <span class="unit">€</span>
+    <label for="km-max">Km máx.</label>
+    <input type="range" id="km-range" min="0" max="130000" step="1000" value="80000" aria-label="Kilómetros máximos con deslizador">
+    <input type="number" id="km-max" min="0" max="130000" step="1000" value="80000" inputmode="numeric" aria-label="Kilómetros máximos"> <span class="unit">km</span>
+    <button type="button" class="reset-btn" id="global-reset">Ver todos</button>
+    <p class="filter-summary" id="price-summary" aria-live="polite">Filtra la tabla «Todos los coches» por precio final y km (por defecto ≤ 80.000 km).</p>
+  </div>
+</div>
+<main>
+<section id="todos-los-coches">
+    <h2>Todos los coches — filtro global por precio y km</h2>
+    <p class="note">Reúne todas las unidades de este HTML (Alemania, España y resto de Europa) y las nuevas de <strong>Coches.net, AutoScout24.es, Wallapop y Milanuncios</strong>. La barra superior filtra <strong>solo por precio final y por km</strong>; las notas de cada coche se mantienen. Orden inicial: precio final ascendente. En las unidades de España el precio base es el precio al contado publicado con IVA incluido y no se descuenta IVA (confirma factura de exportación: si es empresa y se emite exenta, el ahorro puede ser ~21%); los precios de Alemania/UE ya vienen con neto de IVA cuando consta en la ficha. Sin transporte. Portugal (Standvirtual): las unidades T8 2022 dentro de 80.000 km rondan 49.900 € o más, por encima de España; no se añadieron. <strong>T8 descartado por fiabilidad</strong> (y el T6 Recharge de Volvo): fuera de la tabla maestra, del ranking de fiabilidad y de accesorios; el resto de PHEV de otras marcas se mantiene etiquetado como PHEV.</p>
+    <div class="table-scroll">
+      <table id="master-table">
+        <thead><tr><th class="num">#</th><th>Coche</th><th class="num">Año / km</th><th class="num">Total Andorra</th><th>Notas</th></tr></thead>
+        <tbody id="master-body"></tbody>
+      </table>
+    </div>
+    <p class="filter-empty" id="master-empty" hidden>Sin resultados con esos límites de precio y km.</p>
+  </section>
+  <section>
+    <div class="grid-facts">
+      <div class="fact"><b>2344</b><span>fichas de listado revisadas (AutoScout24 + mobile.de)</span></div>
+      <div class="fact"><b>198</b><span>páginas de detalle abiertas y verificadas</span></div>
+      <div class="fact"><b>146</b><span>coches aptos tras filtros obligatorios</span></div>
+      <div class="fact"><b>101</b><span>SUV grandes 2021+ analizados</span></div>
+      <div class="fact"><b>25</b><span>aptos fuera de Alemania (AT/BE/NL/FR/ES)</span></div>
+      <div class="fact"><b>0 €</b><span>transporte: lo trasladas tú</span></div>
+      <div class="fact"><b>18</b><span>XC90 con filtro de accesorios (7 sin 360°; sin T8)</span></div>
+    </div>
+    <div class="callout"><strong>Filtros del ranking general:</strong> 4x4, cámara 360°, asientos calefactables delanteros, diésel, matriculación 2021+ (las de 2020 van aparte: hay que confirmar fabricación ≥2020), sin daños declarados, sin Mercedes, Italia descartada. Solo se incluyen unidades con precio neto de exportación (IVA alemán/UE deducible) o precio bruto cuando el IVA no es recuperable. <strong>Calefacción estacionaria</strong> puntúa y se indica en cada ficha. Las secciones nuevas añaden el <strong>filtro de accesorios (incluye XC90 sin 360°)</strong>, el ranking de fiabilidad y alternativas híbridas de la clase.</div>
+    <div class="callout ok"><strong>Si priorizas la fiabilidad mecánica:</strong> este “Mejor unidad” responde a la puntuación original (precio/equipamiento/km). En el <strong>ranking Volvo XC90 por fiabilidad</strong> (más abajo) manda el <strong>XC90 B5 gasolina 2025 de Auto Osmann (15.000 km, 44.461,96 €)</strong>; el B5 diésel queda segundo. <strong>T8 descartado por fiabilidad</strong>: fuera del ranking y de la tabla maestra (el T6 Recharge de Volvo también queda fuera).</div>
+    <h2>Mejor unidad: Volvo XC90 B5 AWD Ultimate Bright (07/2024)</h2>
+    <div class="winner">
+      <div>
+        <h3>Volvo XC90 <span class="muted">· 07/2024 · 29.999 km · 235 CV</span></h3>
+        <div class="muted small">B5 AWD Ultimate Bright+LUFT+AHK+22'+360°+</div>
+        <div class="price">45.980,56 € <span class="muted" style="font-size:13px;font-weight:500">precio final matriculado en Andorra</span></div>
+        <div class="small">Neto 43.428,00 € · IGI 4,5% 1954,26 € · trámites 598,30 € · bruto alemán 51.680,00 €</div>
+        <div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">360°</span><span class="chip">Asientos calef.</span><span class="chip">4x4</span></div>
+        <ul class="why">
+          <li>2024 de fabricación, 29.999 km, 1 propietario, historial de servicio, ITV nueva; concesionario oficial Volvo (Essen-Kray).</li>
+          <li>7 plazas, 235 CV, cambio automático, 22", suspensión neumática, techo panorámico, HUD, AHK, Harman Kardon, clima 4 zonas.</li>
+          <li>Calefacción estacionaria, asientos delanteros y traseros calefactables y volante calefactado: ideal para Andorra.</li>
+          <li>CO₂ 199 g/km → taxa de tinença 96 €/año (8 € en el primer mes incluido).</li>
+        </ul>
+        <p class="small"><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-ultimate-bright+luft+ahk+22-+360-+-diesel-weiss-cat_ma73gr201519ge1348va3743mt5349tr8199-ef818aec-4eba-4bf2-9b01-d80c0312bb99" target="_blank" rel="noopener">Ver ficha original en AutoScout24</a> · Vendedor: Volvo Centrum Rhein Ruhr GmbH · Essen-Kray (DE) · 5★ (29)</p>
+        <p class="note">Equipo declarado por el concesionario oficial Volvo; 1 dueño, historial de servicio y ITV nueva. Pide COC y confirma que no tiene siniestros.</p>
+      </div>
+      <div>
+        <div class="fact" style="background:#e9f7ef;border-color:#aadcc0"><b>Por qué gana</b><span>La puntuación bruta dejaba un empate técnico con el Touareg R-Line 2023 (0,746 vs 0,739). Se elige el XC90 por 7 plazas, año 2024, 29.999 km, 1 dueño, ITV nueva y concesionario oficial Volvo. El Touareg es la mejor compra si no necesitas 7 plazas (4.214 € menos).</span></div>
+      </div>
+    </div>
+    <div class="podium">
+      <div class="card"><span class="badge b-top">1</span> <b><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-ultimate-bright+luft+ahk+22-+360-+-diesel-weiss-cat_ma73gr201519ge1348va3743mt5349tr8199-ef818aec-4eba-4bf2-9b01-d80c0312bb99" target="_blank" rel="noopener">Volvo XC90</a></b><span class="muted small">07/2024 · 29.999 km · 235 CV</span><div><strong>45.980,56 €</strong> <span class="muted small">total Andorra</span></div><div class="small">Calef. estacionaria · 7 plazas · Pano · AHK · HUD · Susp. neumática · Audio premium</div></div><div class="card"><span class="badge b-mid">2</span> <b><a class="ext" href="https://www.autoscout24.de/angebote/volkswagen-touareg-3-0-tdi-4m-r-line-standheiz-hud-360-ahk-diesel-schwarz-cat_ma74gr18285ge1315va3237mt5094tr6469-6fd8f1eb-ae55-454b-86ac-82ee33c08919" target="_blank" rel="noopener">Volkswagen Touareg</a></b><span class="muted small">01/2023 · 40.114 km · 231 CV</span><div><strong>41.766,03 €</strong> <span class="muted small">total Andorra</span></div><div class="small">Calef. estacionaria · Pano · AHK · HUD · Susp. neumática · Masaje · Ventilación</div></div><div class="card"><span class="badge b-low">3</span> <b><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-r-design-awd-7-sitz-four-c-massage-hud-360-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr6324-8f87fc8f-9ca2-414d-8c2d-06aebf538f46" target="_blank" rel="noopener">Volvo XC90</a></b><span class="muted small">02/2021 · 81.636 km · 235 CV</span><div><strong>32.606,91 €</strong> <span class="muted small">total Andorra</span></div><div class="small">Calef. estacionaria · 7 plazas · Pano · AHK · HUD · Susp. neumática · Audio premium</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ranking SUV grandes 2021+ — de mejor a peor (33 unidades)</h2>
+    <p class="note">Orden: 38% equipamiento (extra sobre los 3 obligatorios), 32% precio final, 18% estado (km/año), 12% antigüedad. Ajuste: el XC90 2024 pasa al nº1 por 7 plazas, fabricación 2024 y concesionario oficial; en puntuación bruta Touareg R-Line 0,746 y XC90 0,739. Enlaces directos a la ficha. Todos cumplen 4x4, 360° y asientos calefactables.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Coche</th><th class="num">Año / km</th><th class="num">Precio final</th><th>Extras destacados</th><th>Vendedor / país</th><th>Requisitos y notas</th></tr></thead>
+        <tbody><tr>
+    <td class="rank"><span class="badge b-top">1</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-ultimate-bright+luft+ahk+22-+360-+-diesel-weiss-cat_ma73gr201519ge1348va3743mt5349tr8199-ef818aec-4eba-4bf2-9b01-d80c0312bb99" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 AWD Ultimate Bright+LUFT+AHK+22'+360°+</div></td>
+    <td class="num">07/2024<div class="muted small">29.999 km · 235 CV</div></td>
+    <td class="num"><strong>45.980,56 €</strong><div class="muted small">neto 43.428,00 € · bruto 51.680,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Volvo Centrum Rhein Ruhr GmbH<div class="muted">Essen-Kray (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño · Historial de servicio · ITV/HU nueva · Fabricación 2024</div><div class="warn">Equipo declarado por el concesionario oficial Volvo; 1 dueño, historial de servicio y ITV nueva. Pide COC y confirma que no tiene siniestros.</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-top">2</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volkswagen-touareg-3-0-tdi-4m-r-line-standheiz-hud-360-ahk-diesel-schwarz-cat_ma74gr18285ge1315va3237mt5094tr6469-6fd8f1eb-ae55-454b-86ac-82ee33c08919" target="_blank" rel="noopener">Volkswagen Touareg</a><div class="muted small">3.0 TDI 4M R LINE STANDHEIZ,HUD,360°,AHK</div></td>
+    <td class="num">01/2023<div class="muted small">40.114 km · 231 CV</div></td>
+    <td class="num"><strong>41.766,03 €</strong><div class="muted small">neto 39.394,96 € · bruto 46.880,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Masaje</span><span class="chip">Ventilación</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autohaus Royal GmbH<div class="muted">Ludwigsfelde (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · Historial de servicio</div><div class="warn">La ficha incluye Luftfederung, pero la descripción también dice «Federung Standard»: confirmar con el vendedor. 5 plazas.</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-top">3</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-r-design-awd-7-sitz-four-c-massage-hud-360-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr6324-8f87fc8f-9ca2-414d-8c2d-06aebf538f46" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">R Design AWD 7 SITZ/FOUR-C/MASSAGE/HUD/360°</div></td>
+    <td class="num">02/2021<div class="muted small">81.636 km · 235 CV</div></td>
+    <td class="num"><strong>32.606,91 €</strong><div class="muted small">neto 30.630,25 € · bruto 36.450,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Masaje</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">J.W. Handelsgesellschaft mbH<div class="muted">Herges-Hallenberg (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · ITV/HU nueva</div><div class="warn">Servicio nuevo 11/2026 según vendedor; AS24 no marca historial completo. Solo incluye un juego de ruedas.</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">4</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=58165262513888" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Volvo XC90 B5 D AWD Plus Bright 7SITZ+PANO+STANDHZG+</div></td>
+    <td class="num">10/2022<div class="muted small">19.188 km · 235 CV</div></td>
+    <td class="num"><strong>38.710,50 €</strong><div class="muted small">neto 36.471,00 € · bruto 43.400,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autohaus Winterfell GmbH 12351 Berlin 4.7 Sterne (837)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño</div><div class="warn">1 dueño, Scheckheft y último servicio a 14.559 km. Sin HUD/AHK/aire (sí Standheizung, 360, pano, H&amp;K).</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">6</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volkswagen-touareg-3-0-tdi-210-kw-4motion-r-line-final-edition-diesel-silber-cat_ma74gr18285ge1315va3237mt5094tr480909-2a0ea6fd-57c5-417b-aecb-95e82d6ca024" target="_blank" rel="noopener">Volkswagen Touareg</a><div class="muted small">3.0 TDI 210 kW 4Motion R-Line Final Edition</div></td>
+    <td class="num">04/2026<div class="muted small">25 km · 286 CV</div></td>
+    <td class="num"><strong>63.455,59 €</strong><div class="muted small">neto 60.142,86 € · bruto 71.570,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Ventilación</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Schmidt Automobile GmbH<div class="muted">Weißenburg (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · Fabricación 2026</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">7</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-ultimate-bright-awd-7-sitzer-ad-standhzg-digitales-diesel-weiss-cat_ma73gr201519ge1348va3743mt5349tr8199-73e5424a-47de-4275-a6ef-1db53827f599" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Ultimate Bright AWD 7-Sitzer AD StandHZG Digitales</div></td>
+    <td class="num">03/2024<div class="muted small">17.723 km · 235 CV</div></td>
+    <td class="num"><strong>51.434,48 €</strong><div class="muted small">neto 48.647,06 € · bruto 57.890,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Audio premium</span><span class="chip">Masaje</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Moll Automobile GmbH &amp; Co. KG<div class="muted">Aachen (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · Fabricación 2023</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">8</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright+lichtpak+360-+pano+-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-e3ed4e8b-2bb9-4a8d-8c3b-94bc13c73f23" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 AWD Plus Bright+LICHTPAK+360°+PANO+</div></td>
+    <td class="num">09/2023<div class="muted small">49.142 km · 235 CV</div></td>
+    <td class="num"><strong>39.042,81 €</strong><div class="muted small">neto 36.789,00 € · bruto 43.780,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">Volvo Centrum Rhein Ruhr GmbH<div class="muted">Mülheim an der Ruhr (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño · Historial de servicio · ITV/HU nueva · Fabricación 2023</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">11</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-momentum-pro-awd-7sitz-ahk-hud-360-sthzg-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5498-41aa6a2f-adf2-47fd-b41f-d6618d1537a8" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Momentum Pro AWD 7Sitz*AHK*HUD*360*STHZG</div></td>
+    <td class="num">04/2022<div class="muted small">92.700 km · 235 CV</div></td>
+    <td class="num"><strong>31.312,08 €</strong><div class="muted small">neto 29.395,00 € · bruto 34.980,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Automarkt Immelborn GmbH<div class="muted">Barchfeld Immelborn (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">13</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volkswagen-touareg-3-0-tdi-dsg-4motion-r-line-standh-hud-ahk-matrix-l-diesel-schwarz-cat_ma74gr18285ge1315va3237mt5094tr480909-e92b6c58-19ec-48c0-99fe-149e1a2354f5" target="_blank" rel="noopener">Volkswagen Touareg</a><div class="muted small">3.0 TDI DSG 4Motion R-Line STANDH HUD AHK MATRIX L</div></td>
+    <td class="num">06/2023<div class="muted small">31.300 km · 231 CV</div></td>
+    <td class="num"><strong>43.152,73 €</strong><div class="muted small">neto 40.714,29 € · bruto 48.450,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autohaus Bierschneider GmbH<div class="muted">Beilngries (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">14</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-plusbright-7-sitz-led+-ahk-standh-360-pilot-diesel-cat_ma73gr201519ge1348va3743mt5349tr5939-26fcea14-609a-44c2-9a8b-fb1c98c0ab4d" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">PlusBright 7-SITZ/LED+/AHK/STANDH/360/PILOT</div></td>
+    <td class="num">09/2023<div class="muted small">43.514 km · 235 CV</div></td>
+    <td class="num"><strong>37.261,11 €</strong><div class="muted small">neto 35.084,03 € · bruto 41.750,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">J.W. Handelsgesellschaft mbH<div class="muted">Herges-Hallenberg (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">15</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-diesel-plus-bright-awd-7-sitzer-standhzg-el-pa-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr5939-c9298149-8381-456e-b621-e145f6563fae" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 Diesel Plus Bright AWD 7-Sitzer StandHZG El. Pa</div></td>
+    <td class="num">01/2024<div class="muted small">21.133 km · 235 CV</div></td>
+    <td class="num"><strong>48.457,54 €</strong><div class="muted small">neto 45.798,32 € · bruto 54.500,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Moll Automobile GmbH &amp; Co. KG<div class="muted">Bergheim (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Fabricación 2023</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">16</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-ultimate-bright-awd-7-sitzer-ad-standhzg-ahk-digit-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr8199-36b50201-0da6-40df-8281-08812bf9009c" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Ultimate Bright AWD 7-Sitzer AD StandHZG AHK Digit</div></td>
+    <td class="num">03/2024<div class="muted small">60.748 km · 235 CV</div></td>
+    <td class="num"><strong>44.409,27 €</strong><div class="muted small">neto 41.924,37 € · bruto 49.890,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">Masaje</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Moll Automobile GmbH &amp; Co. KG<div class="muted">Aachen (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · Fabricación 2023</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">17</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=60225336918496" target="_blank" rel="noopener">Audi Q7</a><div class="muted small">Audi Q7 45 TDI qu 7 SITZE PANO,NACHTSICHT,LASER,360°</div></td>
+    <td class="num">01/2023<div class="muted small">86.276 km · 231 CV</div></td>
+    <td class="num"><strong>38.253,83 €</strong><div class="muted small">neto 36.034,00 € · bruto 42.880,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span></div></td>
+    <td class="small">Autohaus Royal GmbH 12529 Schönefeld 4.8 Sterne (570)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño</div><div class="warn">7 plazas, Standheizung, HUD, suspensión neumática y Matrix. 86.276 km.</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">18</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5d-awd-plus-bright-acc-pano-stdhz-360-hk-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr5939-0bfd661f-283e-42ff-bd8e-f0cc21e40bbb" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5D AWD Plus Bright ACC PANO STDHz 360 H&amp;K</div></td>
+    <td class="num">12/2023<div class="muted small">22.010 km · 235 CV</div></td>
+    <td class="num"><strong>42.302,16 €</strong><div class="muted small">neto 39.908,00 € · bruto 47.490,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus Koch GmbH<div class="muted">Berlin (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva · Fabricación 2024</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">20</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/audi-q8-50-tdi-quattro-s-line-sth-matrix-pano-bo-ahk-diesel-schwarz-cat_ma9gr74734ge739mt1259tr479963-5c99208e-6ef8-4720-9bdf-ce0b6bb2f775" target="_blank" rel="noopener">Audi Q8</a><div class="muted small">50 TDI quattro S-Line STH Matrix Pano B&amp;O AHK</div></td>
+    <td class="num">12/2022<div class="muted small">42.157 km · 286 CV</div></td>
+    <td class="num"><strong>50.317,99 €</strong><div class="muted small">neto 47.571,00 € · bruto 56.610,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autohaus Ostmann GmbH &amp; Co. KG<div class="muted">Wolfhagen (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño · Historial de servicio · ITV/HU nueva · Fabricación 2022</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">21</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-plus-bright-awd-b5-diesel-eu6d-7-sitzer-standhzg-a-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-d49e6f7e-d46b-4ed5-9172-0129029640fe" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Plus Bright AWD B5 Diesel EU6d 7-Sitzer StandHZG A</div></td>
+    <td class="num">08/2023<div class="muted small">46.384 km · 235 CV</div></td>
+    <td class="num"><strong>40.895,88 €</strong><div class="muted small">neto 38.554,62 € · bruto 45.880,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Moll Automobile GmbH &amp; Co. KG<div class="muted">Aachen (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Fabricación 2023</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">22</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-plus-dark-awd-7-sitzer-standhzg-el-panodach-digit-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr5945-07040e7f-6367-4e85-bfee-6fdc449b1b7a" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Plus Dark AWD 7-Sitzer StandHZG El. Panodach Digit</div></td>
+    <td class="num">10/2022<div class="muted small">60.697 km · 235 CV</div></td>
+    <td class="num"><strong>39.842,10 €</strong><div class="muted small">neto 37.546,22 € · bruto 44.680,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Moll Automobile GmbH &amp; Co. KG<div class="muted">Aachen (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Fabricación 2022</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">23</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-utimate-bright+360-+standhz+lm-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr8199-eb36fa7b-043e-45af-a7ae-acab41f513ad" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 AWD Utimate Bright+360°+STANDHZ+LM</div></td>
+    <td class="num">04/2024<div class="muted small">37.474 km · 235 CV</div></td>
+    <td class="num"><strong>44.373,35 €</strong><div class="muted small">neto 41.890,00 € · bruto 49.850,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Volvo Centrum Rhein Ruhr GmbH<div class="muted">Mülheim an der Ruhr (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño · Historial de servicio · ITV/HU nueva · Fabricación 2024</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">24</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/audi-q7-50-tdi-s-line-air-matrix-ahk-360-acc-hud-side-diesel-schwarz-cat_ma9gr18683ge738mt1250tr6654-763c6119-db17-431d-8485-90ea2b5948df" target="_blank" rel="noopener">Audi Q7</a><div class="muted small">50 TDI S-Line AIR/MATRIX/AHK/360/ACC/HUD/SIDE</div></td>
+    <td class="num">07/2021<div class="muted small">86.700 km · 286 CV</div></td>
+    <td class="num"><strong>35.723,57 €</strong><div class="muted small">neto 33.605,04 € · bruto 39.990,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Parabrisas calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">J.W. Handelsgesellschaft mbH<div class="muted">Herges-Hallenberg (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">25</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/audi-q8-50tdi-s-line-acc-pano-bo-360-lufa-ahk-standh-diesel-grau-cat_ma9gr74734ge739mt1259tr479963-ef9097e3-a5bd-402c-87f6-a6cd6f010aec" target="_blank" rel="noopener">Audi Q8</a><div class="muted small">50TDI S-LINE ACC PANO B&amp;O 360°LUFA AHK STANDH</div></td>
+    <td class="num">05/2023<div class="muted small">24.800 km · 286 CV</div></td>
+    <td class="num"><strong>52.391,64 €</strong><div class="muted small">neto 49.563,00 € · bruto 58.980,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Auto Georg GmbH<div class="muted">Wiesbaden (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">26</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-d-awd-plus-bright-7sitz+pano+memory+360+-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-e03cd349-4363-4d64-9266-88cd3e122f3d" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 D AWD PLUS BRIGHT 7SITZ+PANO+MEMORY+360+</div></td>
+    <td class="num">09/2023<div class="muted small">32.819 km · 235 CV</div></td>
+    <td class="num"><strong>36.953,85 €</strong><div class="muted small">neto 34.790,00 € · bruto 41.400,00 €</div></td>
+    <td><div class="chips"><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">Autohaus Winterfell<div class="muted">Berlin (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">27</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=61477552536224" target="_blank" rel="noopener">Audi Q8</a><div class="muted small">Audi Q8 3.0 TDI 50 quattro S-line AHK|Pano|B&amp;O|Valcon</div></td>
+    <td class="num">03/2022<div class="muted small">102.532 km · 286 CV</div></td>
+    <td class="num"><strong>41.878,58 €</strong><div class="muted small">neto 39.495,00 € · bruto 46.999,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autohaus Fugel GmbH 09125 Chemnitz 4.3 Sterne (365)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">28</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-xc-90-r-design-awd-bluetooth-navi-led-klima-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr2388-fe146368-9a95-4caf-a7ef-2e09d84f0566" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">XC 90 R Design AWD Bluetooth Navi LED Klima</div></td>
+    <td class="num">02/2022<div class="muted small">80.890 km · 235 CV</div></td>
+    <td class="num"><strong>33.966,88 €</strong><div class="muted small">neto 31.924,00 € · bruto 37.990,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">scanAutomobile GmbH<div class="muted">Kolbermoor (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">29</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-d-awd-plus-dark-7sitz+pano+luft+standhzg-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5945-a36c3c4d-6c61-4274-893f-b204769678aa" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 D AWD PLUS DARK 7SITZ+PANO+LUFT+STANDHZG</div></td>
+    <td class="num">08/2023<div class="muted small">76.100 km · 235 CV</div></td>
+    <td class="num"><strong>39.057,61 €</strong><div class="muted small">neto 36.807,00 € · bruto 43.800,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus Winterfell<div class="muted">Berlin (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">30</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=48412738442048" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Volvo XC90 B5 Ultim Bright ACC/360°/HuD/AHK/Pano/7-Sit</div></td>
+    <td class="num">01/2023<div class="muted small">114.993 km · 235 CV</div></td>
+    <td class="num"><strong>39.154,80 €</strong><div class="muted small">neto 36.900,00 € · bruto 36.900,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">Autohaus Niederlehme 15713 Königs Wusterhausen 4.7 Sterne (12)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · IVA a confirmar</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">31</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-plus-bright-awd-7-sitzer-ad-standhzg-el-panodach-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr5939-f780a229-ae95-41e0-b11d-102866320e02" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Plus Bright AWD 7-Sitzer AD StandHZG El. Panodach</div></td>
+    <td class="num">05/2023<div class="muted small">78.922 km · 235 CV</div></td>
+    <td class="num"><strong>37.384,06 €</strong><div class="muted small">neto 35.201,68 € · bruto 41.890,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Moll Automobile GmbH &amp; Co. KG<div class="muted">Bergheim (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Fabricación 2022</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">32</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=461024335" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Volvo XC90 R Design AWD 22*STHZG*ACC*Sdach*H&amp;K*HUD</div></td>
+    <td class="num">01/2021<div class="muted small">97.144 km · 235 CV</div></td>
+    <td class="num"><strong>32.102,09 €</strong><div class="muted small">neto 30.151,00 € · bruto 35.880,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Automarkt-Immelborn GmbH 36456 Barchfeld - Immelborn 4.5 Sterne (642)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">33</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-r-design-awd-7sitzer-pano-headup-standheizu-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr6324-3eaf5163-fb05-43ff-92fc-d9caa7d8da72" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">R Design AWD 7SITZER PANO HEADUP STANDHEIZU</div></td>
+    <td class="num">06/2022<div class="muted small">120.000 km · 235 CV</div></td>
+    <td class="num"><strong>32.206,59 €</strong><div class="muted small">neto 30.251,00 € · bruto 35.999,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Garage Schäfer<div class="muted">Fuldatal (Kassel) (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">34</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volkswagen-touareg-3-0-tdi-v6-4motion-edition-20-tip-ahk-diesel-weiss-cat_ma74gr18285ge1315va3237mt5094tr6469-4dcba8e0-2a47-4b31-9ef4-5493fd992ba7" target="_blank" rel="noopener">Volkswagen Touareg</a><div class="muted small">3.0 TDI V6 4Motion Edition 20 Tip. AHK</div></td>
+    <td class="num">01/2023<div class="muted small">96.088 km · 286 CV</div></td>
+    <td class="num"><strong>34.836,63 €</strong><div class="muted small">neto 32.756,30 € · bruto 38.980,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">AHK</span><span class="chip">Susp. neumática</span><span class="chip">Ventilación</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Fischer Automobile GmbH<div class="muted">Neumarkt (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Fabricación 2023</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">35</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-xc-90-plus-bright-awd-22-ahk-standheizung-360-led-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr5939-dd697181-4b8b-470a-af39-5045620f3379" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">XC 90 Plus Bright AWD 22 AHK Standheizung 360 LED</div></td>
+    <td class="num">03/2023<div class="muted small">76.100 km · 235 CV</div></td>
+    <td class="num"><strong>35.636,10 €</strong><div class="muted small">neto 33.529,00 € · bruto 39.900,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">Auto Eder Traunstein<div class="muted">Traunstein/Obb. (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">37</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-xc-90-ultimate-bright-awd-acc-360-pano-navi-led-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr8199-aecd61da-848c-498e-9af7-a7e88fa71d82" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">XC 90 Ultimate Bright AWD-ACC/360°/Pano. Navi LED</div></td>
+    <td class="num">08/2024<div class="muted small">24.800 km · 235 CV</div></td>
+    <td class="num"><strong>47.131,10 €</strong><div class="muted small">neto 44.529,00 € · bruto 52.990,00 €</div></td>
+    <td><div class="chips"><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus München<div class="muted">München (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">38</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=46596728766816" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Volvo XC90 B5 Inscription AWD AHK Panorama Standheiz.</div></td>
+    <td class="num">05/2022<div class="muted small">96.000 km · 235 CV</div></td>
+    <td class="num"><strong>38.684,55 €</strong><div class="muted small">neto 36.450,00 € · bruto 36.450,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">Autohaus Schmitz GmbH 52351 Düren 5 Sterne (69)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · IVA a confirmar</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">40</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=57239004389696" target="_blank" rel="noopener">Volkswagen Touareg</a><div class="muted small">Volkswagen Touareg TOUAREG 3.0TDi 4M R LINE 21Z./ACC/PANO/AHK/360°</div></td>
+    <td class="num">04/2023<div class="muted small">108.931 km · 231 CV</div></td>
+    <td class="num"><strong>34.933,51 €</strong><div class="muted small">neto 32.849,00 € · bruto 39.090,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Susp. neumática</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Reinhardt Automobile GmbH 58091 Hagen 4.7 Sterne (1538)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño</div></td>
+  </tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Mejores unidades por modelo (2021+)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Modelo</th><th>Coche</th><th class="num">Precio final</th><th>Extras clave</th><th class="num">Año / km</th><th>Vendedor / país</th></tr></thead>
+        <tbody><tr><td><strong>Volvo XC90</strong></td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-ultimate-bright+luft+ahk+22-+360-+-diesel-weiss-cat_ma73gr201519ge1348va3743mt5349tr8199-ef818aec-4eba-4bf2-9b01-d80c0312bb99" target="_blank" rel="noopener">B5 AWD  Ultimate Bright+LUFT+AHK+22'+360°+</a></td><td class="num"><strong>45.980,56 €</strong><div class="muted small">neto 43.428,00 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">7 plazas</span> <span class="chip">Pano</span> <span class="chip">AHK</span> <span class="chip">HUD</span> <span class="chip">Susp. neumática</span> <span class="chip">Audio premium</span> <span class="chip">Clima 4 zonas</span></td><td class="num">07/2024 · 29.999 km</td><td class="small">Volvo Centrum Rhein Ruhr GmbH (DE)</td></tr><tr><td><strong>Volkswagen Touareg</strong></td><td><a class="ext" href="https://www.autoscout24.de/angebote/volkswagen-touareg-3-0-tdi-4m-r-line-standheiz-hud-360-ahk-diesel-schwarz-cat_ma74gr18285ge1315va3237mt5094tr6469-6fd8f1eb-ae55-454b-86ac-82ee33c08919" target="_blank" rel="noopener">3.0 TDI 4M R LINE STANDHEIZ,HUD,360°,AHK</a></td><td class="num"><strong>41.766,03 €</strong><div class="muted small">neto 39.394,96 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">Pano</span> <span class="chip">AHK</span> <span class="chip">HUD</span> <span class="chip">Susp. neumática</span> <span class="chip">Masaje</span> <span class="chip">Ventilación</span> <span class="chip">ACC</span></td><td class="num">01/2023 · 40.114 km</td><td class="small">Autohaus Royal GmbH (DE)</td></tr><tr><td><strong>Audi Q7</strong></td><td><a class="ext" href="https://suchen.mobile.de/fahrzeuge/details.html?id=60225336918496" target="_blank" rel="noopener">Audi Q7 45 TDI qu 7 SITZE PANO,NACHTSICHT,LASER,360°</a></td><td class="num"><strong>38.253,83 €</strong><div class="muted small">neto 36.034,00 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">7 plazas</span> <span class="chip">Pano</span> <span class="chip">AHK</span> <span class="chip">HUD</span> <span class="chip">Susp. neumática</span> <span class="chip">Clima 4 zonas</span> <span class="chip">Matrix/LED</span></td><td class="num">01/2023 · 86.276 km</td><td class="small">Autohaus Royal GmbH 12529 Schönefeld 4.8 Sterne (570) (DE)</td></tr><tr><td><strong>Audi Q8</strong></td><td><a class="ext" href="https://www.autoscout24.de/angebote/audi-q8-50-tdi-quattro-s-line-sth-matrix-pano-bo-ahk-diesel-schwarz-cat_ma9gr74734ge739mt1259tr479963-5c99208e-6ef8-4720-9bdf-ce0b6bb2f775" target="_blank" rel="noopener">50 TDI quattro S-Line STH Matrix Pano B&amp;O AHK</a></td><td class="num"><strong>50.317,99 €</strong><div class="muted small">neto 47.571,00 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">Pano</span> <span class="chip">AHK</span> <span class="chip">Susp. neumática</span> <span class="chip">Audio premium</span> <span class="chip">Clima 4 zonas</span> <span class="chip">Matrix/LED</span> <span class="chip">ACC</span></td><td class="num">12/2022 · 42.157 km</td><td class="small">Autohaus Ostmann GmbH &amp; Co. KG (DE)</td></tr><tr><td><strong>Volvo XC60</strong></td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc60-b4d-awd-ultimate-dark-stdhzg-bw-luft-acc-diesel-grau-cat_ma73gr201518ge1346va3742mt5324tr8202-78747b51-93a6-4711-924a-1fca1df864cf" target="_blank" rel="noopener">B4D AWD Ultimate Dark*STDHZG*B&amp;W*LUFT*ACC</a></td><td class="num"><strong>47.930,53 €</strong><div class="muted small">neto 45.294,00 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">Pano</span> <span class="chip">AHK</span> <span class="chip">HUD</span> <span class="chip">Susp. neumática</span> <span class="chip">Audio premium</span> <span class="chip">Masaje</span> <span class="chip">Ventilación</span></td><td class="num">11/2024 · 10.730 km</td><td class="small">Autohaus Prokop GmbH (DE)</td></tr><tr><td><strong>BMW X5</strong></td><td><a class="ext" href="https://www.autoscout24.de/angebote/bmw-x5-30d-xdrive-m-sport-pro-+ahk+sth+lm21-+360-+-diesel-grau-cat_ma13gr16406ge84va3223mt353tr480005-03458b71-c185-4744-b478-b0852fc73489" target="_blank" rel="noopener">30d xDrive M SPORT PRO +AHK+STH+LM21''+360°+</a></td><td class="num"><strong>61.154,83 €</strong><div class="muted small">neto 57.941,18 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">AHK</span> <span class="chip">HUD</span> <span class="chip">Audio premium</span> <span class="chip">ACC</span> <span class="chip">Volante calef.</span> <span class="chip">Park Assist</span></td><td class="num">09/2024 · 9990 km</td><td class="small">Autohaus J. Hautmann GmbH (DE)</td></tr><tr><td><strong>BMW X7</strong></td><td><a class="ext" href="https://suchen.mobile.de/fahrzeuge/details.html?id=441721998" target="_blank" rel="noopener">BMW X7 XDRIVE40D M-Sport HUD Luftfederung Panodach N</a></td><td class="num"><strong>52.811,37 €</strong><div class="muted small">neto 49.957,00 €</div></td><td><span class="chip">7 plazas</span> <span class="chip">Pano</span> <span class="chip">HUD</span> <span class="chip">Susp. neumática</span> <span class="chip">Clima 4 zonas</span> <span class="chip">Matrix/LED</span> <span class="chip">ACC</span> <span class="chip">Asientos tras. calef.</span></td><td class="num">06/2022 · 47.591 km</td><td class="small">Autohaus Euler Mühlheim GmbH 63322 Rödermark 4.8 Sterne (46) (DE)</td></tr><tr><td><strong>BMW X6</strong></td><td><a class="ext" href="https://www.autoscout24.de/angebote/bmw-x6-xdrive30d-m-sport-navi-laser-pano-shzv+h-acc-diesel-cat_ma13gr19110ge93va3262mt380tr480006-2a0f4510-befe-4289-8756-f058280314bb" target="_blank" rel="noopener">xDrive30d M Sport Navi.Laser.Pano.SHZv+h.ACC</a></td><td class="num"><strong>42.696,13 €</strong><div class="muted small">neto 40.285,00 €</div></td><td><span class="chip">Calef. estacionaria</span> <span class="chip">Pano</span> <span class="chip">AHK</span> <span class="chip">HUD</span> <span class="chip">Matrix/LED</span> <span class="chip">ACC</span> <span class="chip">Asientos tras. calef.</span> <span class="chip">Volante calef.</span></td><td class="num">09/2022 · 84.840 km</td><td class="small">Stadel Heilbronn (DE)</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>SUV medianos (Volvo XC60) — mejores 11 (2021+)</h2>
+    <p class="note">Mismo filtro obligatorio (4x4, 360°, asientos calefactables). El XC60 2024 Ultimate Dark de Autohaus Prokop es la mejor puntuación global (0,788) y el menor kilometraje (10.730 km), pero es un segmento inferior y cuesta 1.950 € más que el XC90 ganador.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Coche</th><th class="num">Año / km</th><th class="num">Precio final</th><th>Extras</th><th>Vendedor / país</th><th>Notas</th></tr></thead>
+        <tbody><tr>
+    <td class="rank"><span class="badge b-top">1</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-b4d-awd-ultimate-dark-stdhzg-bw-luft-acc-diesel-grau-cat_ma73gr201518ge1346va3742mt5324tr8202-78747b51-93a6-4711-924a-1fca1df864cf" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">B4D AWD Ultimate Dark*STDHZG*B&amp;W*LUFT*ACC</div></td>
+    <td class="num">11/2024<div class="muted small">10.730 km · 197 CV</div></td>
+    <td class="num"><strong>47.930,53 €</strong><div class="muted small">neto 45.294,00 € · bruto 53.900,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Masaje</span><span class="chip">Ventilación</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus Prokop GmbH<div class="muted">Jüterbog (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-top">2</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=53010205914144" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">Volvo XC60 B4 AWD Ultimate Dark AHK+360+Standhzg+SD+Ha</div></td>
+    <td class="num">11/2022<div class="muted small">75.107 km · 197 CV</div></td>
+    <td class="num"><strong>28.681,63 €</strong><div class="muted small">neto 26.874,00 € · bruto 31.980,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus Rastetter GmbH - Vertriebszentrum Karlsruhe 76227 Karlsruhe 4.6 Sterne (268)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-top">3</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-plus-dark-awd-diesel-grau-cat_ma73gr201518ge1346va3742mt5324tr5942-dba63cdd-302d-4e41-9278-11a75376f153" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">Plus Dark AWD</div></td>
+    <td class="num">06/2024<div class="muted small">10.000 km · 197 CV</div></td>
+    <td class="num"><strong>38.706,50 €</strong><div class="muted small">neto 36.471,00 € · bruto 43.400,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">AUTO GOTZLER e.K.<div class="muted">Seefeld (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">4</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-b4-ultimate-dark-awd-ahk-luftfw-hud-pano-hk-diesel-beige-cat_ma73gr201518ge1346va3742mt5324tr8202-06929030-a233-4ce5-bd55-198c2f6dc516" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">B4 Ultimate Dark AWD AHK LUFTFW HUD PANO HK</div></td>
+    <td class="num">01/2024<div class="muted small">22.600 km · 197 CV</div></td>
+    <td class="num"><strong>40.905,44 €</strong><div class="muted small">neto 38.571,43 € · bruto 45.900,00 €</div></td>
+    <td><div class="chips"><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Automobile Tierhold GmbH<div class="muted">Augsburg (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 1 dueño · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">5</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-b4-diesel-plus-bright-awd-pano-ahk-diesel-schwarz-cat_ma73gr201518ge1346va3742mt5324tr5936-d618b1f3-27d8-42cd-adc2-2fa1060dc569" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">B4 Diesel Plus Bright AWD/Pano/AHK</div></td>
+    <td class="num">12/2022<div class="muted small">82.877 km · 197 CV</div></td>
+    <td class="num"><strong>28.611,62 €</strong><div class="muted small">neto 26.807,00 € · bruto 31.900,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Ventilación</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus Leyers GmbH<div class="muted">Warendorf (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">6</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-inscription-awd-pano-5j-garantie-1hand-voll-diesel-grau-cat_ma73gr201518ge1346va3742mt5324tr4604-bd151ec4-864c-4bf7-bf9e-af55078d2c88" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">Inscription AWD|Pano|5J.Garantie|1Hand|VOLL</div></td>
+    <td class="num">04/2022<div class="muted small">95.681 km · 197 CV</div></td>
+    <td class="num"><strong>29.576,41 €</strong><div class="muted small">neto 27.730,25 € · bruto 32.999,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Planet-Cars<div class="muted">Rottweil (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">8</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-b5-awd-inscription-ahk-led-360-lm-pano-diesel-schwarz-cat_ma73gr201518ge1346va3742mt5326tr4604-f5f48672-1ceb-4f32-a41d-d9a1061b967b" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">B5 AWD Inscription AHK LED 360° LM PANO</div></td>
+    <td class="num">10/2021<div class="muted small">69.216 km · 235 CV</div></td>
+    <td class="num"><strong>27.776,20 €</strong><div class="muted small">neto 26.007,56 € · bruto 30.949,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autohaus Benjamin Göttgens GmbH<div class="muted">Soest (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · Historial de servicio · ITV/HU nueva</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">9</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=60772408321536" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">Volvo XC60 B4 Inscription AWD Standheizung</div></td>
+    <td class="num">09/2021<div class="muted small">61.434 km · 197 CV</div></td>
+    <td class="num"><strong>28.215,56 €</strong><div class="muted small">neto 26.428,00 € · bruto 31.449,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">FSN Autozentrum Sachs GmbH 18273 Güstrow 4.6 Sterne (64)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">10</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-xc60-b4-d-awd-plus-dark-nappa+pano+standheizung-diesel-grau-cat_ma73gr201518ge1346va3742mt5324tr5942-c4a78fbd-eca8-41bb-9b13-fa4cfe8c7922" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">XC60 B4 D AWD Plus Dark NAPPA+PANO+STANDHEIZUNG</div></td>
+    <td class="num">05/2024<div class="muted small">47.165 km · 197 CV</div></td>
+    <td class="num"><strong>31.764,38 €</strong><div class="muted small">neto 29.824,00 € · bruto 35.490,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">Ventilación</span><span class="chip">ACC</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Emil Frey NRW-Garage<div class="muted">Düsseldorf (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">11</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-awd-plus-dark-21zoll-360grad-voll-led-winterpaket-diesel-blau-cat_ma73gr201518ge1346va3742mt5324tr5942-8d16c8da-bc3b-4074-8984-3761a0056090" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">AWD Plus Dark *21Zoll*360Grad*Voll-LED*Winterpaket</div></td>
+    <td class="num">11/2022<div class="muted small">37.415 km · 197 CV</div></td>
+    <td class="num"><strong>30.358,84 €</strong><div class="muted small">neto 28.478,99 € · bruto 33.890,00 €</div></td>
+    <td><div class="chips"><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">MOHAG Motorwagen-Handelsgesellschaft mbH<div class="muted">Gelsenkirchen (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · Fabricación 2022</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-low">12</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc60-b4-diesel-awd-plus-dark-19-allwetter-acc-ahk-sta-diesel-grau-cat_ma73gr201518ge1346va3742mt5324tr5942-eec7d339-7620-4440-851e-a65e473eeaec" target="_blank" rel="noopener">Volvo XC60</a><div class="muted small">B4 Diesel AWD Plus Dark 19'' Allwetter ACC AHK Sta</div></td>
+    <td class="num">01/2024<div class="muted small">57.100 km · 197 CV</div></td>
+    <td class="num"><strong>31.237,00 €</strong><div class="muted small">neto 29.319,33 € · bruto 34.890,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Automobile Pütter Vertriebs-GmbH<div class="muted">Iserlohn (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 1 dueño · Historial de servicio · ITV/HU nueva · Fabricación 2023</div></td>
+  </tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Opciones baratas de 2020 (confirmar año de fabricación)</h2>
+    <div class="callout">Andorra exige fabricación 2020 o posterior. Una unidad matriculada en 2020 puede ser de fabricación 2019: pide el COC o fecha de fabricación antes de comprarla. No las incluyo en el ranking principal.</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Coche</th><th class="num">Año / km</th><th class="num">Precio final</th><th>Extras</th><th>Vendedor / país</th></tr></thead>
+        <tbody><tr>
+    <td class="rank"><span class="badge b-top">1</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=54453331689184" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Volvo XC90 +B5+AWD+R-Design+HeadUp+BLIS+AHKsemi+PanoSHD</div></td>
+    <td class="num">01/2020<div class="muted small">89.031 km · 235 CV</div></td>
+    <td class="num"><strong>33.081,08 €</strong><div class="muted small">neto 31.084,00 € · bruto 36.990,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Frank Schmetzer Automobile 38114 Braunschweig 4.6 Sterne (141)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-top">2</span></td>
+    <td><a class="ext strong" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-inscription-awd-hud-pano-ahk-sthz-luftf-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5354tr4608-91d7d4a4-b3e5-452f-b02f-6562e519ca68" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">B5 Inscription AWD HUD/Pano/AHK/STHZ/Luftf.</div></td>
+    <td class="num">12/2020<div class="muted small">118.320 km · 235 CV</div></td>
+    <td class="num"><strong>28.607,62 €</strong><div class="muted small">neto 26.807,00 € · bruto 31.900,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Audio premium</span><span class="chip">Ventilación</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Schwedengarage GmbH<div class="muted">Frankfurt (oder) (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · Historial de servicio</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-top">3</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=54377025884704" target="_blank" rel="noopener">Volkswagen Touareg</a><div class="muted small">Volkswagen Touareg 3.0TDI 4M DSG MATRIX NAVI AHK PANO 360°</div></td>
+    <td class="num">08/2020<div class="muted small">117.265 km · 231 CV</div></td>
+    <td class="num"><strong>28.689,99 €</strong><div class="muted small">neto 26.882,00 € · bruto 31.990,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Susp. neumática</span><span class="chip">Ventilación</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div></td>
+    <td class="small">Autohaus Babelsberg GmbH &amp; Co. KG 14482 Potsdam 4.8 Sterne (82)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">5</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=60270311836576" target="_blank" rel="noopener">Volvo XC90</a><div class="muted small">Volvo XC90 B5 D AWD R-Design/7Sitz/AHK/ACC/Standheizun</div></td>
+    <td class="num">05/2020<div class="muted small">117.175 km · 235 CV</div></td>
+    <td class="num"><strong>36.117,85 €</strong><div class="muted small">neto 33.990,00 € · bruto 33.990,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">7 plazas</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Masaje</span><span class="chip">Clima 4 zonas</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div></td>
+    <td class="small">Autohaus Yusufi 22047 Hamburg 4.8 Sterne (178)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Unfallfrei · 2 dueños · IVA a confirmar</div></td>
+  </tr><tr>
+    <td class="rank"><span class="badge b-mid">6</span></td>
+    <td><a class="ext strong" href="https://suchen.mobile.de/fahrzeuge/details.html?id=54841526786880" target="_blank" rel="noopener">BMW X5</a><div class="muted small">BMW X5 xDrive30d M Sport |LASER|HUD|PANO|AHK|H/K</div></td>
+    <td class="num">02/2020<div class="muted small">99.000 km · 265 CV</div></td>
+    <td class="num"><strong>38.310,44 €</strong><div class="muted small">neto 36.092,00 € · bruto 42.950,00 €</div></td>
+    <td><div class="chips"><span class="chip">Calef. estacionaria</span><span class="chip">Pano</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Audio premium</span><span class="chip">Matrix/LED</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Park Assist</span></div></td>
+    <td class="small">Autopoint Inh. Fouad Nasser El Dine 38644 Goslar 4.8 Sterne (77)<div class="muted"> (DE)</div></td>
+    <td class="small">✓ 360° · ✓ Asientos calef. · ✓ 4x4<div class="muted">Accidentes: confirmar · 2 dueños</div></td>
+  </tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  
+
+  <section>
+    <h2>Fiabilidad: qué dicen las fuentes</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag tag-top">1ª opción</span>
+        <h3>B5 gasolina mild hybrid (250 CV)</h3>
+        <p class="small">2.0 turbo gasolina + 48V, Aisin 8v, AWD. Sin batería de alta tensión de propulsión, sin ERAD, sin AdBlue/DPF/EGR. La Guía de compra de Autocar cita al especialista Richard Brooks: «Petrol engines are the most reliable… I would stick with a basic petrol engine». Riesgos residuales: batería de 12 V y electrónica/infotainment; suspensión neumática solo si la lleva (evítala para máxima fiabilidad); techo panorámico: revisar desagües.</p>
+        <p class="small"><strong>Mantenimiento estimado:</strong> 1.300–2.400 €/año (Carchecker, B6 gasolina; el B5 es similar).</p>
+      </div>
+      <div class="card">
+        <span class="tag tag-mid">2ª opción</span>
+        <h3>B5 diésel mild hybrid (235 CV)</h3>
+        <p class="small">Buen par y consumos; bloque probado con 48V. Pero Autocar avisa: «With diesels, we tend to see problems with the EGR or the AdBlue systems». En Andorra, con trayectos cortos y fríos, el DPF y el EGR se ensucian; peor para uso urbano. CompletaCar: «the D5/B5 cars are certainly a better bet in terms of dependability» frente al T8.</p>
+        <p class="small"><strong>Mantenimiento estimado:</strong> 1.150–1.950 €/año; suspensión neumática: compresor y muelles caros.</p>
+      </div>
+      
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Fuente</th><th>Dato clave</th></tr></thead>
+        <tbody>
+          <tr><td><a class="ext" href="https://www.whatcar.com/volvo/xc90/4x4/used-review/n838/reliability" target="_blank" rel="noopener">What Car? — XC90 usado (29/05/2026)</a></td><td>XC90: 90,4 %, 10º de 14 SUV de 7 plazas; por encima del Audi Q7 . Volvo marca: 21º de 30 (90,9 %), por encima de Audi y Mercedes; por debajo de BMW y Lexus. Fallos eléctricos y costes caros fuera de garantía; recomienda garantía extendida.</td></tr>
+          <tr><td><a class="ext" href="https://www.autocar.co.uk/car-review/volvo/xc90-2015-2024/reliability" target="_blank" rel="noopener">Autocar — XC90 (25/11/2024)</a></td><td>«Petrol engines are the most reliable. Plug-ins are a law unto themselves…». ERAD: ~4.000 £, Volvo puede cubrir el 50 % como gesto comercial. Diésel: EGR/AdBlue. Revisar caja, aire, software y desagües del techo.</td></tr>
+          <tr><td><a class="ext" href="https://insideevs.com/features/772711/volvo-erad-problems-solutions/" target="_blank" rel="noopener">InsideEVs — fallos ERAD (22/09/2025)</a></td><td>ERAD1 (MY2016-17): el más problemático. ERAD2 (2018-2022): mejor, pero con fallos. ERAD3 (MY2022.5+): rediseñado, 143 CV, 18,8 kWh, Google; el más fiable. Cambiar aceite diferencial cada 50.000–100.000 km; reparación en concesionario > 10.000 $.</td></tr>
+          <tr><td><a class="ext" href="https://www.completecar.ie/askusanything/question/18168/Has-the-Volvo-XC90-T8-PHEV-a-rear-axle-issue" target="_blank" rel="noopener">CompleteCar.ie — consulta (07/06/2025)</a></td><td>ERAD es un punto débil conocido; mejoras desde 2018; los Recharge de 2020 en adelante son «relatively safe bet»; «the D5/B5 cars are certainly a better bet in terms of dependability». Evitar T8 antiguos salvo ERAD reciente.</td></tr>
+          <tr><td><a class="ext" href="https://www.jalopnik.com/1998565/volvo-reliability-consumer-reports" target="_blank" rel="noopener">Consumer Reports vía Jalopnik (19/10/2025)</a></td><td>CR recomendó XC90 y XC60 PHEV 2025, pero ambos con <strong>42/100</strong> de fiabilidad prevista; XC90 9º empatado en su clase. Volvo: 15ª marca en fiabilidad de coche nuevo; 7ª en usados.</td></tr>
+          <tr><td><a class="ext" href="https://www.carchecker.pro/reports/volvo_xc90_mk2_t8_recharge.html" target="_blank" rel="noopener">Carchecker — XC90 T8</a> y <a class="ext" href="https://www.carchecker.pro/reports/volvo_xc90_mk2_b5.html" target="_blank" rel="noopener">B5</a></td><td>T8: ERAD, HVCH, OBC, compresor de aire, drenaje de 12 V, degradación de batería; garantía de batería 8 años/160.000 km con 70 % de capacidad. B5: EGR/DPF en trayectos cortos, aire caro, pantallas Sensus.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  
+
+  <section>
+    <h2>Ranking Volvo XC90 — fiabilidad primero (≤ 80.000 km)</h2>
+    <p class="note">Orden: 1) tipo de motor (B5 gasolina &gt; B5 diésel; T8 descartado por fiabilidad), 2) sin accidentes y con historial/ITV, 3) años/km, 4) precio y equipamiento (calefacción estacionaria valorada). Todos: 4x4, 360°, asientos calefactables delanteros, 7 plazas y ≤ 80.000 km. Precio final = neto + IGI 4,5 % + 590,30 € de trámites + primer mes de taxa de tinença (8 € gasolina/diésel aprox.; 2 € T8). No incluye transporte.</p>
+    <div class="table-scroll" id="ranking-wrap">
+      <table id="ranking-volvo">
+        <thead><tr><th>#</th><th>Coche / variante</th><th>Motor</th><th class="num">Año / km</th><th class="num">Bruto / neto</th><th class="num">Total Andorra</th><th>Equipo y fiabilidad</th><th>Vendedor / ciudad</th></tr></thead>
+        <tbody>
+<tr data-group="gasolina" data-price="44461.96">
+            <td class="rank"><span class="badge b-top">1</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright-7-sitzer-ahk-360-k-benzin-weiss-cat_ma73gr201519ge1348va3743mt5348tr5939-5f5d8a94-200b-4ac8-bf6a-a744399e773f" target="_blank" rel="noopener"><strong>Volvo XC90 B5 AWD Plus Bright</strong></a><div class="muted small">7 plazas · AHK · 360° · HUD</div></td>
+            <td><strong>B5 gasolina</strong><div class="muted small">mild hybrid 48V · 250 CV · 4x4</div></td>
+            <td class="num">04/2025<div class="muted small">15.000 km</div></td>
+            <td class="num">49.950 €<div class="muted small">neto 41.974,79 €</div></td>
+            <td class="num"><strong>44.461,96 €</strong><div class="muted small">IGI 1.888,87 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef.</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Matrix LED</span><span class="chip">Harman Kardon</span><span class="chip">7 plazas</span></div><div class="small">1 dueño · Scheckheft · ITV nueva · sin accidentes. Sin SH, sin pano, sin aire: menos piezas caras que fallar. Garantía ampliable a 3 años según anuncio.</div></td>
+            <td class="small">Auto Osmann GmbH<div class="muted">Krefeld (DE)</div></td>
+          </tr>
+<tr data-group="gasolina" data-price="43451.66">
+            <td class="rank"><span class="badge b-top">2</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright-7sitz+ahk+matrix+360+hud-benzin-schwarz-cat_ma73gr201519ge1348va3743mt5348tr5939-1904c85e-7dd1-45be-b676-e95b90ad145b" target="_blank" rel="noopener"><strong>Volvo XC90 B5 AWD Plus Bright</strong></a><div class="muted small">7 plazas · AHK · Matrix · 360° · HUD</div></td>
+            <td><strong>B5 gasolina</strong><div class="muted small">mild hybrid 48V · 250 CV · 4x4</div></td>
+            <td class="num">02/2025<div class="muted small">31.390 km</div></td>
+            <td class="num">48.800 €<div class="muted small">neto 41.008,00 €</div></td>
+            <td class="num"><strong>43.451,66 €</strong><div class="muted small">IGI 1.845,36 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef. del. y tras.</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">Matrix LED</span><span class="chip">Harman Kardon</span><span class="chip">Google Maps</span><span class="chip">Nordico</span></div><div class="small">1 dueño · Scheckheft · ITV nueva · sin accidentes. Sin SH, sin pano, sin aire. Garantía ampliable a 3 años.</div></td>
+            <td class="small">Autohaus Winterfell<div class="muted">Berlin (DE)</div></td>
+          </tr>
+<tr data-group="gasolina" data-price="40984.48">
+            <td class="rank"><span class="badge b-top">3</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-ultimate-bright-awd-massage-panorama-360-hea-benzin-blau-cat_ma73gr201519ge1348va3743mt5348tr8199-3d8e919c-53c0-4e37-b157-08590b9cccab" target="_blank" rel="noopener"><strong>Volvo XC90 B5 Ultimate Bright AWD</strong></a><div class="muted small">Masaje · Panorama · 360° · SH</div></td>
+            <td><strong>B5 gasolina</strong><div class="muted small">mild hybrid 48V · 250 CV · 4x4</div></td>
+            <td class="num">09/2023<div class="muted small">39.550 km</div></td>
+            <td class="num">45.990 €<div class="muted small">neto 38.647,06 €</div></td>
+            <td class="num"><strong>40.984,48 €</strong><div class="muted small">IGI 1.739,12 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef.</span><span class="chip">SH</span><span class="chip">Techo panorama</span><span class="chip">AHK</span><span class="chip">HUD</span><span class="chip">LED + Fernlichtassistent</span><span class="chip">Masaje</span><span class="chip">Four-C (no neumática)</span></div><div class="small">1 dueño · sin accidentes declarados. Historial de servicio e ITV no marcados en el anuncio: confirmar. No consta cuero (textil/lana aceptado). Confirmar factura con IVA deducible.</div></td>
+            <td class="small">La Linea Franca KFZ.Handels-GmbH<div class="muted">Bonn (DE)</div></td>
+          </tr>
+<tr data-group="diesel" data-price="42302.16">
+            <td class="rank"><span class="badge b-mid">4</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5d-awd-plus-bright-acc-pano-stdhz-360-hk-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr5939-0bfd661f-283e-42ff-bd8e-f0cc21e40bbb" target="_blank" rel="noopener"><strong>Volvo XC90 B5D AWD Plus Bright</strong></a><div class="muted small">ACC · Pano · SH · 360° · H&amp;K</div></td>
+            <td><strong>B5 diésel</strong><div class="muted small">mild hybrid 48V · 235 CV · 4x4</div></td>
+            <td class="num">12/2023<div class="muted small">22.010 km</div></td>
+            <td class="num">47.490 €<div class="muted small">neto 39.908,00 €</div></td>
+            <td class="num"><strong>42.302,16 €</strong><div class="muted small">IGI 1.795,86 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef.</span><span class="chip">SH</span><span class="chip">Techo panorama</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div><div class="small">Unfallfrei · 1 dueño · historial de servicio · ITV nueva · fabricación 2024. Sin AHK, HUD ni aire. Riesgo diésel: EGR/AdBlue/DPF si haces trayectos cortos.</div></td>
+            <td class="small">Autohaus Koch GmbH<div class="muted">Berlin (DE)</div></td>
+          </tr>
+<tr data-group="diesel" data-price="36953.85">
+            <td class="rank"><span class="badge b-mid">5</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-d-awd-plus-bright-7sitz+pano+memory+360+-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-e03cd349-4363-4d64-9266-88cd3e122f3d" target="_blank" rel="noopener"><strong>Volvo XC90 B5D AWD Plus Bright</strong></a><div class="muted small">7 plazas · Pano · Memory · 360°</div></td>
+            <td><strong>B5 diésel</strong><div class="muted small">mild hybrid 48V · 235 CV · 4x4</div></td>
+            <td class="num">09/2023<div class="muted small">32.819 km</div></td>
+            <td class="num">41.400 €<div class="muted small">neto 34.790,00 €</div></td>
+            <td class="num"><strong>36.953,85 €</strong><div class="muted small">IGI 1.565,55 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef.</span><span class="chip">Techo panorama</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div><div class="small">Unfallfrei · 1 dueño · ITV nueva. Sin SH; historial de servicio no marcado: confirmar. Sin aire.</div></td>
+            <td class="small">Autohaus Winterfell<div class="muted">Berlin (DE)</div></td>
+          </tr>
+<tr data-group="diesel" data-price="37261.11">
+            <td class="rank"><span class="badge b-mid">6</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-plusbright-7-sitz-led+-ahk-standh-360-pilot-diesel-cat_ma73gr201519ge1348va3743mt5349tr5939-26fcea14-609a-44c2-9a8b-fb1c98c0ab4d" target="_blank" rel="noopener"><strong>Volvo XC90 B5D AWD PlusBright 7-SITZ</strong></a><div class="muted small">LED+ · AHK · StandH · 360° · Pilot</div></td>
+            <td><strong>B5 diésel</strong><div class="muted small">mild hybrid 48V · 235 CV · 4x4</div></td>
+            <td class="num">09/2023<div class="muted small">43.514 km</div></td>
+            <td class="num">41.750 €<div class="muted small">neto 35.084,03 €</div></td>
+            <td class="num"><strong>37.261,11 €</strong><div class="muted small">IGI 1.578,78 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef.</span><span class="chip">SH</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span></div><div class="small">Unfallfrei · 1 dueño · historial de servicio · ITV nueva. Sin pano, HUD ni aire.</div></td>
+            <td class="small">J.W. Handelsgesellschaft mbH<div class="muted">Herges-Hallenberg (DE)</div></td>
+          </tr>
+<tr data-group="diesel" data-price="35636.10">
+            <td class="rank"><span class="badge b-mid">7</span></td>
+            <td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-xc-90-plus-bright-awd-22-ahk-standheizung-360-led-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr5939-dd697181-4b8b-470a-af39-5045620f3379" target="_blank" rel="noopener"><strong>Volvo XC90 B5D AWD Plus Bright</strong></a><div class="muted small">22" · AHK · Standheizung · 360°</div></td>
+            <td><strong>B5 diésel</strong><div class="muted small">mild hybrid 48V · 235 CV · 4x4</div></td>
+            <td class="num">03/2023<div class="muted small">76.100 km</div></td>
+            <td class="num">39.900 €<div class="muted small">neto 33.529,00 €</div></td>
+            <td class="num"><strong>35.636,10 €</strong><div class="muted small">IGI 1.508,81 €</div></td>
+            <td><div class="chips"><span class="chip good">360°</span><span class="chip good">Asientos calef.</span><span class="chip">SH</span><span class="chip">AHK</span><span class="chip">Audio premium</span><span class="chip">ACC</span><span class="chip">Asientos tras. calef.</span><span class="chip">Volante calef.</span><span class="chip">Parabrisas calef.</span></div><div class="small">Unfallfrei · 1 dueño · historial de servicio · ITV nueva. 76.100 km: cerca del límite de 80.000; a cambio es el más barato con SH/AHK.</div></td>
+            <td class="small">Auto Eder Traunstein<div class="muted">Traunstein (DE)</div></td>
+          </tr>
+</tbody>
+      </table>
+    </div>
+    
+    <div class="callout"><strong>¿Y el XC90 de JWHG nº5 (63.484 km, 34.810,29 €)?</strong> No está en este ranking porque <strong>no lleva cámara 360°</strong> (y tampoco AHK); el ranking exige 360°. Es una unidad muy completa (SH, techo panorámico, HUD, masaje, Napa, H&amp;K, clima 4 zonas, asientos y volante calefactables). La tienes en la <a href="#accesorios-xc90">tabla de accesorios con filtros</a>, filtro «Sin 360°», junto a otras unidades sin 360° y a las alternativas Lexus/Toyota/Mazda/Genesis.</div>
+  </section>
+
+  <section>
+    <h2>Más B5 diésel ≤ 80.000 km (alternativas)</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>#</th><th>Coche / variante</th><th class="num">Año / km</th><th class="num">Total Andorra</th><th>Equipo / notas</th><th>Vendedor / ciudad</th></tr></thead>
+        <tbody>
+          <tr><td class="num">A</td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-plus-bright-awd-b5-diesel-eu6d-7-sitzer-standhzg-a-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-d49e6f7e-d46b-4ed5-9172-0129029640fe" target="_blank" rel="noopener">Volvo XC90 Plus Bright AWD B5D</a></td><td class="num">08/2023<div class="muted small">46.384 km</div></td><td class="num"><strong>40.895,88 €</strong></td><td class="small">SH, 7 plazas, AHK, audio, ACC, asientos tras. calef., volante calef., Park Assist. Unfallfrei, 1 dueño; sin historial marcado.</td><td class="small">Moll Automobile<div class="muted">Aachen (DE)</div></td></tr>
+          <tr><td class="num">B</td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-diesel-plus-bright-awd-7-sitzer-standhzg-el-pa-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr5939-c9298149-8381-456e-b621-e145f6563fae" target="_blank" rel="noopener">Volvo XC90 B5 Diesel Plus Bright AWD</a></td><td class="num">01/2024<div class="muted small">21.133 km</div></td><td class="num"><strong>48.457,54 €</strong></td><td class="small">SH, 7 plazas, pano, audio, ACC, Park Assist. Unfallfrei, 1 dueño, fab. 2023; sin historial marcado; 4.000 € más que opciones similares.</td><td class="small">Moll Automobile<div class="muted">Bergheim (DE)</div></td></tr>
+          <tr><td class="num">C</td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-plus-dark-awd-7-sitzer-standhzg-el-panodach-digit-diesel-schwarz-cat_ma73gr201519ge1348va3743mt5349tr5945-07040e7f-6367-4e85-bfee-6fdc449b1b7a" target="_blank" rel="noopener">Volvo XC90 Plus Dark AWD 7-Sitzer</a></td><td class="num">10/2022<div class="muted small">60.697 km</div></td><td class="num"><strong>39.842,10 €</strong></td><td class="small">SH, pano, audio, ACC, Park Assist. Unfallfrei, 1 dueño, fab. 2022.</td><td class="small">Moll Automobile<div class="muted">Aachen (DE)</div></td></tr>
+          <tr><td class="num">D</td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-ultimate-bright+luft+ahk+22-+360-+-diesel-weiss-cat_ma73gr201519ge1348va3743mt5349tr8199-ef818aec-4eba-4bf2-9b01-d80c0312bb99" target="_blank" rel="noopener">Volvo XC90 B5 AWD Ultimate Bright (anterior nº1)</a></td><td class="num">07/2024<div class="muted small">29.999 km</div></td><td class="num"><strong>45.980,56 €</strong></td><td class="small">SH, 7 plazas, pano, AHK, HUD, <strong>susp. neumática</strong>, audio, clima 4 zonas, ACC. 1 dueño, historial, ITV nueva; <strong>accidentes: confirmar</strong>. Muy equipado, pero 5.000 € más y con aire: baja en fiabilidad.</td><td class="small">Volvo Centrum Rhein Ruhr<div class="muted">Essen-Kray (DE)</div></td></tr>
+          <tr><td class="num">E</td><td><a class="ext" href="https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright+lichtpak+360-+pano+-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-e3ed4e8b-2bb9-4a8d-8c3b-94bc13c73f23" target="_blank" rel="noopener">Volvo XC90 B5 AWD Plus Bright</a></td><td class="num">09/2023<div class="muted small">49.142 km</div></td><td class="num"><strong>39.042,81 €</strong></td><td class="small">SH, pano, <strong>susp. neumática</strong>, audio, ACC, parabrisas calef. 1 dueño, historial, ITV nueva; accidentes: confirmar.</td><td class="small">Volvo Centrum Rhein Ruhr<div class="muted">Mülheim (DE)</div></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Si aceptas 5 plazas y un XC60, hay opciones aún más baratas (p. ej. XC60 B4D AWD Plus Dark 05/2024, 47.165 km, 31.764,38 €, con el mismo filtro de 360° y asientos calefactables).</p>
+  </section>
+
+  <section>
+    <h2>¿Por qué el XC90 de JWHG nº5 no estaba en el ranking?</h2>
+    <div class="callout">
+      <strong>Porque no lleva cámara 360°</strong> (y tampoco enganche AHK). El ranking de fiabilidad exige 360° como requisito, igual que los asientos calefactables y el 4x4. El <a class="ext" href="https://www.jwhg.tech/angebote/volvo/volvo-xc90-b5-d-awd-ultimate-bright/689291/" target="_blank" rel="noopener">XC90 B5 D AWD Ultimate Bright de JWHG (689291)</a> es la unidad nº5 de la primera comparativa: 08/2022, 63.484 km, 235 CV, 7 plazas, 4x4, HUD, panorámico, masaje, Napa, Harman Kardon, clima 4 zonas, asientos y volante calefactables, calefactor estacionario; <strong>total 34.810,29 €</strong>. Sin 360° ni AHK, y con CO₂ 202 g/km (taxa anual 192 €). Sigue siendo una opción muy interesante si aceptas prescindir del 360°: ahora la puedes filtrar abajo con «Sin 360°».
+    </div>
+    <p class="note">Las otras dos unidades de JWHG sin 360° son la nº9 (Ultimate Bright 2024, 61.729 km, 38.218,30 €) y la nº7 (Plus Bright 2023, 32.358 km, 36.558,59 €). También están marcadas como «SIN 360°».</p>
+  </section>
+
+  <section id="accesorios-xc90">
+    <h2>Accesorios XC90 con filtros — 18 unidades (≤ 80.000 km, sin T8)</h2>
+    <p class="note">Todas las filas: Volvo XC90, 7 plazas, 4x4, asientos calefactables delanteros y ≤ 80.000 km. Los filtros de accesorios exigen <strong>todos</strong> los que marques. El precio es final matriculado en Andorra, sin transporte.</p>
+    <div class="controls" role="search" aria-label="Filtros de accesorios XC90">
+      <div class="control-row">
+        <strong>360°</strong>
+        <div class="btn-group" role="group" aria-label="Filtro cámara 360">
+          <button type="button" data-360="all" aria-pressed="true">Todos</button>
+          <button type="button" data-360="yes" aria-pressed="false">Con 360°</button>
+          <button type="button" data-360="no" aria-pressed="false">Sin 360°</button>
+        </div>
+        <strong>Motor</strong>
+        <div class="btn-group" role="group" aria-label="Filtro motor">
+          <button type="button" data-motor="all" aria-pressed="true">Todos</button>
+          <button type="button" data-motor="gasolina" aria-pressed="false">B5 gasolina</button>
+          <button type="button" data-motor="diesel" aria-pressed="false">B5 diésel</button>
+          <button type="button" data-motor="t8" aria-pressed="false">T8 PHEV</button>
+        </div>
+        <label for="acc-price-max">Precio máx.</label>
+        <input type="range" id="acc-price-range" min="33000" max="46000" step="100" value="46000" aria-label="Precio máximo con deslizador">
+        <input type="number" id="acc-price-max" min="33000" max="46000" step="100" value="46000" inputmode="numeric" aria-label="Precio máximo en euros"> <span class="muted small">€</span>
+      </div>
+      <div class="control-row">
+        <strong>Accesorios (todos los marcados)</strong>
+        <div class="check-group" aria-label="Accesorios obligatorios">
+          <label><input type="checkbox" data-feat="sh"> Calef. estacionaria</label>
+          <label><input type="checkbox" data-feat="pano"> Techo panorámico</label>
+          <label><input type="checkbox" data-feat="ahk"> Enganche AHK</label>
+          <label><input type="checkbox" data-feat="hud"> Head-up display</label>
+          <label><input type="checkbox" data-feat="air"> Suspensión neumática</label>
+          <label><input type="checkbox" data-feat="audio"> Audio premium</label>
+          <label><input type="checkbox" data-feat="mass"> Masaje / ventilación</label>
+          <label><input type="checkbox" data-feat="c4"> Clima 4 zonas</label>
+          <label><input type="checkbox" data-feat="rh"> Asientos tras. calef.</label>
+          <label><input type="checkbox" data-feat="steer"> Volante calefactado</label>
+          <label><input type="checkbox" data-feat="acc"> ACC</label>
+          <label><input type="checkbox" data-feat="wind"> Parabrisas calefactado</label>
+        </div>
+        <button type="button" class="reset-btn" id="acc-reset">Restablecer todo</button>
+      </div>
+      <p class="filter-summary" id="acc-summary" aria-live="polite"></p>
+    </div>
+    <div class="table-scroll">
+      <table id="acc-table">
+        <thead><tr><th class="num">#</th><th>Coche</th><th>Motor</th><th class="num">Año / km</th><th class="num">Total Andorra</th><th>360°</th><th>Accesorios</th><th>Notas</th></tr></thead>
+        <tbody id="acc-body"></tbody>
+      </table>
+    </div>
+    <p class="filter-empty" id="acc-empty" hidden>Sin resultados con los filtros seleccionados. Prueba a quitar algún accesorio o ampliar el precio.</p>
+  </section>
+
+  <section>
+    <h2>Lexus y otras alternativas de la clase (no eléctricas)</h2>
+    <div class="callout ok"><strong>Lexus:</strong> el RX 450h / 500h / 450h+ es un SUV premium 4x4 con híbrido o PHEV y fiabilidad de marca top (What Car? y Consumer Reports sitúan a Lexus en cabeza), pero es <strong>5 plazas</strong>. El <strong>RX 450hL</strong> de 7 plazas existió en Europa entre 2018 y 2022, pero es raro; en mi búsqueda alemana de RX ≤80.000 km y ≤65.000 € (36 unidades) no apareció ninguno. El <strong>Lexus TX</strong> de 7 plazas no se vende en Alemania/España: es modelo de EE. UU./Canadá/Corea; importarlo complica COC, homologación y servicio. Si quieres 7 plazas con fiabilidad Toyota/Lexus, la vía práctica es el <strong>Toyota Highlander Hybrid</strong>.</div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Coche</th><th>Tipo</th><th class="num">Año / km</th><th class="num">Plazas</th><th class="num">Total Andorra</th><th>Equipo / notas</th></tr></thead>
+        <tbody>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/lexus-rx-awd-luxury-line-elektro-benzin-schwarz-cat_ma43gr200850ge1843va3544mt12043tr5268-f81a316a-d4d0-4cc2-83ae-861680e036ed" target="_blank" rel="noopener"><strong>Lexus RX 450h AWD Luxury Line</strong></a><div class="muted small">Autohaus Wahl</div></td><td>HEV · 313 CV · 4x4</td><td class="num">07/2021<div class="muted small">61.500 km</div></td><td class="num">5</td><td class="num"><strong>47.514,80 €</strong><div class="muted small">bruto 44.900 € · IVA no deducible</div></td><td class="small">360°, asientos calefactables y ventilados, HUD, panorámico, volante calefactado, ACC. Sin accidentes; 12 meses de garantía de concesionario. Más caro y con más km que el XC90 B5 gasolina equivalente.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/lexus-rx-f-sport-+pano+leder+4x4+led+kamera+-elektro-benzin-braun-cat_ma43gr200850ge1844va3544mt12045tr480428-b4cd4677-cd4e-49d8-a4e6-3044a35ba2de" target="_blank" rel="noopener"><strong>Lexus RX 500h F-Sport</strong></a><div class="muted small">Auto Levy</div></td><td>HEV · 371 CV · 4x4</td><td class="num">03/2023<div class="muted small">73.725 km</div></td><td class="num">5</td><td class="num"><strong>50.182,68 €</strong><div class="muted small">neto 47.453 € · IVA deducible</div></td><td class="small">360°, asientos calefactables del. y tras., pano, HUD, Mark Levinson. Descripción: unfallfrei, Scheckheft, 1. Hand. 73.725 km; 5 plazas.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/lexus-rx-e-four-style-edition-memory-matrix-pano-elektro-benzin-rot-cat_ma43gr200850ge1843va3544mt12043tr480428-0bfb52a9-8112-41cb-a3b3-c91bc75b3049" target="_blank" rel="noopener"><strong>Lexus RX 450h E-Four Style Edition</strong></a><div class="muted small">Auto Levy</div></td><td>HEV · 313 CV · 4x4</td><td class="num">10/2022<div class="muted small">55.293 km</div></td><td class="num">5</td><td class="num"><strong>43.527,08 €</strong><div class="muted small">neto 41.084 € · IVA deducible</div></td><td class="small"><strong>Sin 360°</strong> (sí cámara trasera); asientos calefactables y ventilados, pano, HUD, Matrix LED. Ejemplo de Lexus sin 360° a precio contenido.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/lexus-rx-f-sport-zuverlaessiger-gebrauchter-suv-elektro-benzin-weiss-cat_ma43gr200850ge1843va3544mt12043tr480428-6b9a1e2a-4949-45c1-88d8-1b69e043b8fe" target="_blank" rel="noopener"><strong>Lexus RX 450h F-Sport</strong></a><div class="muted small">DIT München</div></td><td>HEV · 313 CV · 4x4</td><td class="num">05/2016<div class="muted small">49.694 km</div></td><td class="num">5</td><td class="num"><strong>35.068,85 €</strong><div class="muted small">bruto 32.990 € · IVA no deducible</div></td><td class="small">360°, asientos calefactables del. y tras., HUD, ventilados, volante calefactado, ACC. 10 años pero solo 49.694 km; sin garantía indicada.</td></tr>
+          <tr><td colspan="6" class="small"><strong>Descartado:</strong> Lexus RX 450h Luxury AWD 07/2022, 8.000 km, 42.000 € — la ficha declara accidente frontal y reimportación de EE. UU. No entra.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/toyota-highlander-2-5-hybrid-luxury-7-sitzer-navi-360-elektro-benzin-schwarz-cat_ma70gr201461ge1237mt12946tr5260-6bd935a8-0fa2-4f69-bcf3-bac073fd42db" target="_blank" rel="noopener"><strong>Toyota Highlander 2.5 Hybrid Luxury 7-Sitzer</strong></a><div class="muted small">Autohaus Lackmann</div></td><td>HEV · 247 CV · 4x4</td><td class="num">09/2021<div class="muted small">11.900 km</div></td><td class="num">7</td><td class="num"><strong>45.195,60 €</strong><div class="muted small">neto 42.680,67 € · IVA deducible</div></td><td class="small">360°, asientos calefactables, 7 plazas, 4x4, sin accidentes. ¡Solo 11.900 km! Mecánica Toyota e-CVT muy fiable; interior y dinámica un escalón por debajo del XC90. Confirmar factura neta.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/toyota-highlander-2-5-hybrid-hud-navi-jbl-carplay-elektro-benzin-weiss-cat_ma70gr201461ge1237mt12946tr5260-65e24cd4-2975-4f62-b3ad-1eb50b4cf480" target="_blank" rel="noopener"><strong>Toyota Highlander 2.5 Hybrid</strong></a><div class="muted small">Auto Levy</div></td><td>HEV · 247 CV · 4x4</td><td class="num">05/2024<div class="muted small">65.951 km</div></td><td class="num">7</td><td class="num"><strong>46.249,31 €</strong><div class="muted small">neto 43.689 € · IVA deducible</div></td><td class="small">360°, HUD, JBL, asientos calefactables, 7 plazas, 4x4. Siniestros no declarados en el campo de la ficha: confirmar.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/mazda-cx-80-2-5-phev-homura-plus-navi-360-klima-bose-matr-elektro-benzin-weiss-cat_ma46gr200979ge1773mt14205tr4492-4ca839c3-1b85-4894-a4c8-280e27542c67" target="_blank" rel="noopener"><strong>Mazda CX-80 2.5 PHEV Homura Plus</strong></a><div class="muted small">Heinz Niederdorf</div></td><td>PHEV · 328 CV · 4x4</td><td class="num">04/2025<div class="muted small">39.000 km</div></td><td class="num">7</td><td class="num"><strong>35.709,53 €</strong><div class="muted small">neto 33.605 € · IVA deducible</div></td><td class="small">360°, asientos calefactables, Bose, Matrix LED, 7 plazas, 4x4, sin accidentes. Modelo nuevo (2024); PHEV con garantía de fábrica; alternativa moderna y barata, pero historial a largo plazo por demostrar.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/mazda-cx-80-2-5-phev-327ps-homura-plus-bose-matrix-led-360-na-elektro-benzin-schwarz-cat_ma46gr200979ge1773mt14205tr4492-01263fa3-8561-4d99-902c-12a226f1fd79" target="_blank" rel="noopener"><strong>Mazda CX-80 2.5 PHEV Homura Plus</strong></a><div class="muted small">Auto-Bienlein</div></td><td>PHEV · 328 CV · 4x4</td><td class="num">05/2025<div class="muted small">30.526 km</div></td><td class="num">7</td><td class="num"><strong>37.386,75 €</strong><div class="muted small">neto 35.210 € · IVA deducible</div></td><td class="small">360°, asientos calefactables, Bose, Matrix LED, 7 plazas, 4x4, sin accidentes. Confirmar tapicería (no consta cuero; lana/textil aceptado).</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/genesis-gv80-3-0d-awd-luxury-plus-nappa-hud-360-diesel-grau-cat_ma51885gr200589ge2031va3473mt6985tr480259-3e765237-8006-4caa-9745-f24a8762d0ad" target="_blank" rel="noopener"><strong>Genesis GV80 3.0D AWD Luxury Plus</strong></a><div class="muted small">Auto Osmann</div></td><td>Diésel · 272 CV · 4x4</td><td class="num">11/2022<div class="muted small">59.940 km</div></td><td class="num">5</td><td class="num"><strong>≈ 40.071 €</strong><div class="muted small">neto 37.773 € · IVA deducible</div></td><td class="small">360°, Nappa, HUD, asientos calefactables, 4x4, sin accidentes. <strong>5 plazas y sin versión híbrida en Europa</strong>. Genesis dejó de vender sus modelos de combustión en Europa en 2024 (solo stock); la versión híbrida GV80 Hybrid solo está en Corea/EE. UU., sin fecha europea. Servicio y recambios en Andorra: riesgo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout bad"><strong>Genesis:</strong> el GV80 existe en Europa como diésel/gasolina (sin híbrido); la marca cesó la venta de combustión en Reino Unido y Europa continental en agosto de 2024, vendiendo solo stock. El GV80 Hybrid (352 CV) se presentó en Seúl en 2026 y llegará a EE. UU. en 2027, sin fecha europea confirmada. No lo recomiendo para fiabilidad prioritaria y posventa en Andorra.</div>
+    <p class="note"><strong>Otras de la clase:</strong> Kia Sorento HEV/PHEV y Hyundai Santa Fe HEV (7 plazas, más baratos, garantía larga, acabado inferior), Toyota Land Cruiser (7 plazas, muy fiable pero caro y de mayor consumo), y premium con PHEV de 5/7 plazas: VW Touareg eHybrid, BMW X5 xDrive45e/50e, Audi Q7 TFSI e y Porsche Cayenne E-Hybrid (todos más caros que el XC90 T8 o B5). Nada de eléctricos puros en esta lista.</p>
+  </section>
+
+  <section>
+    <h2>¿Hay Audi o BMW a este precio? Sí, aunque con matices</h2>
+    <p class="note">Con el límite de 80.000 km, el Audi Q7 del informe anterior queda fuera (86.276 km). Quedan estas alternativas; la única con 360° + asientos calefactables cerca del precio Volvo es un X5 con IVA no deducible:</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Coche</th><th class="num">Año / km</th><th class="num">Precio</th><th>Notas</th></tr></thead>
+        <tbody>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/bmw-x5-xdrive30d-m-sport-acc-360-kamera-diesel-weiss-cat_ma13gr16406ge84va3223mt353tr480005-9ac87d8e-d9f0-470d-a459-0a08b22fa953" target="_blank" rel="noopener">BMW X5 xDrive30d M Sport</a></td><td class="num">01/2022<div class="muted small">77.604 km</div></td><td class="num"><strong>42.849 €</strong> bruto<div class="muted small">sin IVA deducible · total ~45.375,51 €</div></td><td class="small">360° Kamera, asientos calefactables del. y tras., 4x4, 286 CV, sin accidentes. 77.604 km. Muy sólido mecánicamente (B57 + ZF 8v), pero cerca del límite de km y sin IVA recuperable.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/audi-q8-50-tdi-quattro-s-line-sth-matrix-pano-bo-ahk-diesel-schwarz-cat_ma9gr74734ge739mt1259tr479963-5c99208e-6ef8-4720-9bdf-ce0b6bb2f775" target="_blank" rel="noopener">Audi Q8 50 TDI quattro S-Line</a></td><td class="num">12/2022<div class="muted small">42.157 km</div></td><td class="num"><strong>50.317,99 €</strong> final</td><td class="small">360°, asientos calef., SH, pano, AHK, aire, B&amp;O, Matrix. 5 plazas. Más caro.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/audi-q8-50tdi-s-line-acc-pano-bo-360-lufa-ahk-standh-diesel-grau-cat_ma9gr74734ge739mt1259tr479963-ef9097e3-a5bd-402c-87f6-a6cd6f010aec" target="_blank" rel="noopener">Audi Q8 50 TDI S-Line</a></td><td class="num">05/2023<div class="muted small">24.800 km</div></td><td class="num"><strong>52.391,64 €</strong> final</td><td class="small">360°, calefactables, SH, pano, AHK, aire, B&amp;O. Muy bajo km; 5 plazas.</td></tr>
+          <tr><td><a class="ext" href="https://suchen.mobile.de/fahrzeuge/details.html?id=441721998" target="_blank" rel="noopener">BMW X7 xDrive40d M-Sport</a></td><td class="num">06/2022<div class="muted small">47.591 km</div></td><td class="num"><strong>52.811,37 €</strong> final</td><td class="small">7 plazas, pano, HUD, aire, Matrix, ACC, asientos tras. calef. 340 CV. La alternativa 7 plazas más fiable del grupo, pero +7.000 € sobre el XC90 B5.</td></tr>
+          <tr><td><a class="ext" href="https://www.autoscout24.de/angebote/bmw-x5-30d-xdrive-m-sport-pro-+ahk+sth+lm21-+360-+-diesel-grau-cat_ma13gr16406ge84va3223mt353tr480005-03458b71-c185-4744-b478-b0852fc73489" target="_blank" rel="noopener">BMW X5 30d xDrive M Sport Pro</a></td><td class="num">09/2024<div class="muted small">9.990 km</div></td><td class="num"><strong>61.154,83 €</strong> final</td><td class="small">Prácticamente nuevo, 360°, SH, AHK, 21", pero 16.000 € más que el XC90 B5 de 15.000 km.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>Ranking de marca What Car? 2026:</strong> Volvo 90,9 % (21º/30), por encima de Audi y Mercedes y por debajo de BMW/Lexus. Por tanto, si abrieras la mano a BMW, el X5/X7 son opciones mecánicamente serias; pero a igualdad de 360°, calefactables y ≤80.000 km, pagas ~7.000-16.000 € más (salvo el X5 2022 de 77.604 km sin IVA deducible).</p>
+  </section>
+
+  <section>
+    <h2>Cómo se calcula el precio final en Andorra</h2>
+    <ul>
+      <li><strong>Precio neto de exportación</strong>: precio bruto alemán/UE menos IVA (19% DE, 20% AT, 21% BE/NL/ES, 20% FR) cuando la ficha lo declara deducible; si no es deducible o el vendedor es privado, se usa el precio anunciado. Los anuncios de Smyle o sin IVA confirmado se marcan como «IVA a confirmar».</li>
+      <li><strong>IGI 4,5 %</strong> sobre el precio neto.</li>
+      <li><strong>Trámites</strong>: DUA/transitari 220 € + ITV importación 75,30 € + taxa de matriculació 250 € + placas 45 € = 590,30 €.</li>
+      <li><strong>Taxa de tinença</strong>: primer mes prorrateado según CO₂ (2 € ≤120; 4 € 121–160; 8 € 161–200; 16 € >200 g/km). Anual: 24/48/96/192 €.</li>
+      <li><strong>No incluye</strong>: transporte (lo asumes tú), placas de exportación alemanas (~200–250 €), combustible, peajes, seguro de tránsito, seguro andorrano, COC si falta (~190 €), gestoría.</li>
+      <li>La empresa puede deducir el <strong>50 % del IGI</strong> soportado (art. 63.2.b Llei 11/2012), no restado de los totales.</li>
+    </ul>
+    <h3>Cobertura y descartes</h3>
+    <ul class="note">
+      <li>Mercados: AutoScout24 Alemania, Austria, Bélgica, Países Bajos, Francia y España + mobile.de (Alemania). Italia excluida; sin Mercedes. Suiza no accesible (Cloudflare); Polonia sin stock con estos filtros. Cayenne diésel 2020+ con los filtros: 0 resultados.</li>
+      <li>Fichas de listado revisadas: 1697 de AutoScout24 y 647 de mobile.de; páginas de detalle abiertas: 198; tras deduplicar, 146 coches cumplían 4x4 + 360° + asientos calefactables delanteros + año ≥2020 + diésel + sin daños.</li>
+      <li>Descarte: 13 sin 360°, 20 sin tracción total verificable, 1 con accidente declarado, resto duplicados entre portales o fuera de filtro.</li>
+      <li>La mayoría de las unidades aptas son alemanas: fuera de Alemania solo 25 pasaron los filtros y ninguna entró en el ranking general. Precios y disponibilidad a 19/12/2026; confirmar por teléfono antes de reservar.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Fuentes</h2>
+    <ul class="note">
+      <li>AutoScout24 (DE/AT/BE/NL/FR/ES) y mobile.de — búsquedas con filtros: diésel, 4x4, 360° Kamera, Sitzheizung, 2020+, ≤75.000 €, ≤120.000 km, sin daños; fichas y páginas de detalle abiertas con Chromium (Playwright) el 19/12/2026.</li>
+      <li>IGI y base (art. 51 Llei 11/2012): bopa.mca.ad/llei/11-2012/art-51 · Deducibilidad IGI 50%: bopa.mca.ad/guia/igi-deduible</li>
+      <li>Taxa de tinença por CO₂: jurisprudencia.ad/lleis-andorra/l19940405a · ITV 2026: bopa.ad (epígraf 6.2 = 75,30 €)</li>
+      <li>Taxa matriculació 250 € (Decret 351/2025) · Placas ~45 € y DUA ~220 € (Importocotxe).</li>
+    <li>Fiabilidad Lexus/Toyota: <a class="ext" href="https://www.whatcar.com/news/the-10-most-reliable-car-brands-and-the-least/n28228" target="_blank" rel="noopener">What Car? — marcas más y menos fiables</a> · <a class="ext" href="https://www.jalopnik.com/1998565/volvo-reliability-consumer-reports" target="_blank" rel="noopener">Consumer Reports vía Jalopnik</a> · <a class="ext" href="https://media.lexus.co.uk/lexus-reliably-number-one-for-reliability" target="_blank" rel="noopener">Lexus — número 1 en fiabilidad</a></li>
+      <li>Lexus RX / TX: <a class="ext" href="https://newsroom.lexus.eu/2018-lexus-launches-rx-l-its-first-seven-seats-model-in-europe" target="_blank" rel="noopener">Lexus Europa — RX L, primer 7 plazas (2018)</a> · <a class="ext" href="https://www.motor16.com/noticias/lexus-tx-sensacional-suv-pone-forma/" target="_blank" rel="noopener">Motor16 — Lexus TX no se vende en España</a></li>
+      <li>Genesis: <a class="ext" href="https://www.autonext.co/news/genesis-gv80-g80-hybrid-europe" target="_blank" rel="noopener">AutoNext — GV80 Hybrid dos años después de salir de Europa</a> · <a class="ext" href="https://www.whatcar.com/genesis/gv80/estate/review/n23126" target="_blank" rel="noopener">What Car? — Genesis GV80</a> · <a class="ext" href="https://www.consumerreports.org/cars/genesis/gv80/2026/reliability" target="_blank" rel="noopener">Consumer Reports — GV80 2026</a></li>
+      <li>Precios y anuncios: AutoScout24.de y jwhg.tech, consultados el 19/12/2026. Todos los totales usan la misma fórmula: neto de exportación + IGI 4,5 % + 590,30 € de trámites + primer mes de taxa de tinença (2 € T8/PHEV; 4–8 € híbridos; 8–16 € gasolina/diésel, orientativo según CO₂). No incluye transporte, placas de exportación alemanas, combustible, peajes, seguros, COC si falta ni gestoría. La empresa puede deducirse el 50 % del IGI soportado; no restado. Confirmar siempre factura neta, COC, ITV y siniestros.</li>
+      <li>Unidad descartada de la búsqueda ampliada: XC90 B5D Plus Bright 03/2023, 56.700 km, 39.445 € (total 35.236,92 €) de Autohaus Kirchseeon — la descripción admite un <strong>daño trasero reparado</strong> (factura 21.695,25 €). No entra.</li>
+    </ul>
+  </section>
+</main>
+<footer>Generado 19/12/2026 · Solo unidades 4x4 con 360° y asientos calefactables · Sin Italia · Sin Mercedes · Precios sujetos a confirmación con el vendedor.</footer>
+
+<script>
+var FEAT_LABEL = { sh:'SH', pano:'Techo pano', ahk:'AHK', hud:'HUD', air:'Aire', audio:'Audio premium', mass:'Masaje/Vent.', c4:'Clima 4 zonas', rh:'Asientos tras. calef.', steer:'Volante calef.', acc:'ACC', wind:'Parabrisas calef.' };
+var ACC = [["XC90 B5 AWD Plus-Bright 7S Leder/Beige","https://www.autoscout24.de/angebote/volvo-xc90-xc90-b5-awd-plus-bright-7s-leder-beige-1-hand-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-7eb1b16e-f7f9-4686-8d9e-d1765ded1d37","B5 diésel","diesel","10/2022",64334,33441.61,0,"audio rh steer","Sin 360° · 1. Hand · historial · ITV · sin accidentes · Volvo Centrum Frankfurt"],["XC90 B5D AWD Plus Bright 7 Sitzer","https://www.autoscout24.de/angebote/volvo-xc90-xc90-b5-d-awd-plus-bright-7-sitzer-navi-r-cam-diesel-cat_ma73gr201519ge1348va3743mt5349tr5939-38bce40f-473f-44a0-9e48-4e81fd58d16a","B5 diésel","diesel","11/2022",76512,34749.6,0,"sh pano audio steer acc","Sin 360° · 1 dueño · historial · ITV · sin accidentes · 76.512 km · Auto Naim"],["XC90 B5 D AWD Ultimate Bright (JWHG #5)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-b5-d-awd-ultimate-bright/689291/","B5 diésel","diesel","08/2022",63484,34810.29,0,"sh pano hud mass c4 audio rh steer acc","JWHG · sin 360° · sin AHK · 1 dueño · historial · CO₂ 202 → 192 €/año"],["XC90 Plus Bright AWD 7Sitze (JWHG #12)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-plus-bright-awd-7sitze/496428/","B5 diésel","diesel","09/2023",54304,35241.37,1,"audio rh steer acc wind","JWHG · sin SH, sin pano, sin AHK · 21\" · parabrisas calef."],["XC90 B5 Ultimate Bright AWD","https://www.autoscout24.de/angebote/volvo-xc90-b5-ultimate-bright-awd-pano-7-sitzer-hk-benzin-blau-cat_ma73gr201519ge1348va3743mt5348tr8199-7aca6dff-b855-4085-a649-4a6960847739","B5 gasolina","gasolina","12/2023",68315,35548.33,0,"pano hud c4 audio steer acc","Sin 360° · 1 dueño · historial · ITV · sin accidentes · AUTOLOFT, Braunschweig"],["XC90 B5D AWD Plus Bright","https://www.autoscout24.de/angebote/volvo-xc90-xc-90-plus-bright-awd-22-ahk-standheizung-360-led-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr5939-dd697181-4b8b-470a-af39-5045620f3379","B5 diésel","diesel","03/2023",76100,35636.1,1,"sh ahk audio rh steer acc wind","Unfallfrei · 1 dueño · historial · ITV nueva · Auto Eder, Traunstein"],["XC90 B5 AWD Plus Bright","https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright-recharge-ahk-navi-led-20lm-gjr-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-a5ddae95-90ed-476a-a615-09131c10d36e","B5 diésel","diesel","04/2024",63906,35679.57,0,"ahk audio rh steer acc","Sin 360° · 1 dueño · historial · ITV · sin accidentes · Göttgens, Soest · confirmar IVA"],["XC90 B5 D AWD Plus Bright (JWHG #6)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-b5-d-awd-plus-bright/541149/","B5 diésel","diesel","08/2024",40000,35706.79,1,"sh pano ahk audio rh steer acc","JWHG · 1 dueño · 40.000 km · sin HUD/Nappa/clima 4 zonas"],["XC90 Plus Bright AWD Panorama (JWHG #11)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-plus-bright-awd-panorama/480611/","B5 diésel","diesel","01/2024",49859,36558.59,1,"sh pano rh steer acc","JWHG · sin AHK · audio básico"],["XC90 AWD Plus Bright 7-SITZ (JWHG #7)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-awd-plus-bright-7-sitz/013771/","B5 diésel","diesel","10/2023",32358,36558.59,0,"audio rh steer acc","JWHG · sin 360° · sin pano/AHK/SH · 32.358 km"],["XC90 B5D AWD Plus Bright","https://www.autoscout24.de/angebote/volvo-xc90-b5-d-awd-plus-bright-7sitz+pano+memory+360+-diesel-blau-cat_ma73gr201519ge1348va3743mt5349tr5939-e03cd349-4363-4d64-9266-88cd3e122f3d","B5 diésel","diesel","09/2023",32819,36953.85,1,"pano audio rh steer acc wind","Unfallfrei · 1 dueño · ITV nueva · historial no marcado · Winterfell, Berlín"],["XC90 Plus Bright AWD (JWHG #10)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-plus-bright-awd-7-s/039766/","B5 diésel","diesel","02/2024",44545,37024.01,1,"sh pano ahk audio rh steer acc","JWHG · 1 dueño · sin HUD/Nappa"],["XC90 B5D AWD PlusBright 7-SITZ","https://www.autoscout24.de/angebote/volvo-xc90-plusbright-7-sitz-led+-ahk-standh-360-pilot-diesel-cat_ma73gr201519ge1348va3743mt5349tr5939-26fcea14-609a-44c2-9a8b-fb1c98c0ab4d","B5 diésel","diesel","09/2023",43514,37261.11,1,"sh ahk audio rh steer acc","Unfallfrei · 1 dueño · historial · ITV nueva · JWHG"],["XC90 B5 d AWD Ultimate Bright (JWHG #9)","https://www.jwhg.tech/angebote/volvo/volvo-xc90-b5-d-awd-ultimate-bright/393462/","B5 diésel","diesel","03/2024",61729,38218.3,0,"pano hud audio mass c4 rh steer acc","JWHG · sin 360° · sin AHK · 7 plazas · climatización y Nappa"],["XC90 B5 Ultimate Bright AWD","https://www.autoscout24.de/angebote/volvo-xc90-b5-ultimate-bright-awd-massage-panorama-360-hea-benzin-blau-cat_ma73gr201519ge1348va3743mt5348tr8199-3d8e919c-53c0-4e37-b157-08590b9cccab","B5 gasolina","gasolina","09/2023",39550,40984.48,1,"sh pano ahk hud mass steer","1 dueño · sin accidentes declarados · confirmar historial/ITV · La Linea, Bonn"],["XC90 B5D AWD Plus Bright","https://www.autoscout24.de/angebote/volvo-xc90-b5d-awd-plus-bright-acc-pano-stdhz-360-hk-diesel-grau-cat_ma73gr201519ge1348va3743mt5349tr5939-0bfd661f-283e-42ff-bd8e-f0cc21e40bbb","B5 diésel","diesel","12/2023",22010,42302.16,1,"sh pano audio rh steer acc","Unfallfrei · 1 dueño · historial · ITV nueva · Koch, Berlín"],["XC90 B5 AWD Plus Bright","https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright-7sitz+ahk+matrix+360+hud-benzin-schwarz-cat_ma73gr201519ge1348va3743mt5348tr5939-1904c85e-7dd1-45be-b676-e95b90ad145b","B5 gasolina","gasolina","02/2025",31390,43451.66,1,"ahk hud audio rh acc","1 dueño · Scheckheft · ITV nueva · sin accidentes · Winterfell, Berlín"],["XC90 B5 AWD Plus Bright","https://www.autoscout24.de/angebote/volvo-xc90-b5-awd-plus-bright-7-sitzer-ahk-360-k-benzin-weiss-cat_ma73gr201519ge1348va3743mt5348tr5939-5f5d8a94-200b-4ac8-bf6a-a744399e773f","B5 gasolina","gasolina","04/2025",15000,44461.96,1,"ahk hud audio acc","1 dueño · Scheckheft · ITV nueva · sin accidentes · Auto Osmann, Krefeld"]];
+(function () {
+  var body = document.getElementById('acc-body');
+  var summary = document.getElementById('acc-summary');
+  var empty = document.getElementById('acc-empty');
+  var range = document.getElementById('acc-price-range');
+  var number = document.getElementById('acc-price-max');
+  var state = { max: 46000, f360: 'all', motor: 'all', feats: [] };
+  function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
+  function fmt(n) { return Number(n).toLocaleString('es-ES', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' €'; }
+  function render() {
+    var html = '';
+    var visible = 0;
+    ACC.forEach(function (r, idx) {
+      var price = r[6], f360 = r[7] === 1, feats = r[8].split(' ').filter(Boolean);
+      var show = price <= state.max + 0.004 && (state.f360 === 'all' || (state.f360 === 'yes') === f360) && (state.motor === 'all' || r[3] === state.motor);
+      if (show) { for (var i = 0; i < state.feats.length; i++) { if (feats.indexOf(state.feats[i]) === -1) { show = false; break; } } }
+      if (!show) return;
+      visible++;
+      var chips = feats.map(function (f) { return '<span class="chip">' + (FEAT_LABEL[f] || f) + '</span>'; }).join('') || '<span class="muted small">—</span>';
+      html += '<tr><td class="num">' + (idx + 1) + '</td><td><a class="ext" href="' + esc(r[1]) + '" target="_blank" rel="noopener">' + esc(r[0]) + '</a></td><td>' + esc(r[2]) + '</td><td class="num">' + esc(r[4]) + '<div class="muted small">' + Number(r[5]).toLocaleString('es-ES') + ' km</div></td><td class="num"><strong>' + fmt(price) + '</strong></td><td>' + (f360 ? '<span class="chip good">360°</span>' : '<span class="chip warnc">SIN 360°</span>') + '</td><td><div class="chips">' + chips + '</div></td><td class="small">' + esc(r[9]) + '</td></tr>';
+    });
+    body.innerHTML = html;
+    empty.hidden = visible > 0;
+    var fLabel = state.feats.length ? state.feats.map(function (f) { return FEAT_LABEL[f] || f; }).join(' + ') : 'ninguno';
+    var mLabel = state.motor === 'all' ? 'todos los motores' : (state.motor === 'gasolina' ? 'B5 gasolina' : state.motor === 'diesel' ? 'B5 diésel' : 'T8 PHEV');
+    var cLabel = state.f360 === 'all' ? '360: todos' : (state.f360 === 'yes' ? 'con 360°' : 'sin 360°');
+    summary.textContent = 'Mostrando ' + visible + ' de ' + ACC.length + ' unidades · ' + cLabel + ' · ' + mLabel + ' · precio ≤ ' + fmt(state.max) + ' · accesorios exigidos: ' + fLabel + '.';
+    document.querySelectorAll('.btn-group button[data-360]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-360') === state.f360)); });
+    document.querySelectorAll('.btn-group button[data-motor]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-motor') === state.motor)); });
+    range.value = state.max; number.value = state.max;
+  }
+  document.querySelectorAll('.btn-group button[data-360]').forEach(function (b) { b.addEventListener('click', function () { state.f360 = b.getAttribute('data-360'); render(); }); });
+  document.querySelectorAll('.btn-group button[data-motor]').forEach(function (b) { b.addEventListener('click', function () { state.motor = b.getAttribute('data-motor'); render(); }); });
+  document.querySelectorAll('.check-group input[data-feat]').forEach(function (cb) { cb.addEventListener('change', function () { state.feats = Array.prototype.slice.call(document.querySelectorAll('.check-group input[data-feat]:checked')).map(function (x) { return x.getAttribute('data-feat'); }); render(); }); });
+  range.addEventListener('input', function () { state.max = Math.max(33000, Math.min(46000, Number(range.value) || 46000)); render(); });
+  number.addEventListener('input', function () { if (number.value === '') return; var v = Number(number.value); if (!isFinite(v)) return; state.max = Math.max(33000, Math.min(46000, v)); range.value = state.max; render(); });
+  number.addEventListener('change', function () { var v = Number(number.value); state.max = isFinite(v) ? Math.max(33000, Math.min(46000, v)) : 46000; render(); });
+  document.getElementById('acc-reset').addEventListener('click', function () {
+    state = { max: 46000, f360: 'all', motor: 'all', feats: [] };
+    document.querySelectorAll('.check-group input[data-feat]').forEach(function (cb) { cb.checked = false; });
+    render();
+  });
+  render();
+})();
+</script>
+<script>
+(function () {
+  var NEW_ES_RAW = [{"name":"Volvo XC90 Recharge Inscription XC90 T8 Twin Recharge Inscription AWD Aut.","url":"https://www.autoscout24.es/anuncios/volvo-xc90-recharge-inscription-xc90-t8-twin-recharge-inscription-awd-aut-electro-gasolina-cat_ma73mo18268-0e79fd10-3189-4248-9ed2-3149cd395dd3","year":2021,"km":39900,"price":34000,"total":36122.3,"notes":"techo pano, 7 plazas · sin accidentes · 1 dueño · historial · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · Gijón","source":"AutoScout24.es"},{"name":"Volvo XC90 2.0 B5 D AWD Core Auto","url":"https://www.autoscout24.es/anuncios/volvo-xc90-2-0-b5-d-awd-core-auto-electro-gasolina-gris-cat_ma73mo18268-7cd18133-92ff-45b7-af56-7535a626bfce","year":2023,"km":42250,"price":43990,"total":46567.85,"notes":"sin accidentes · IVA incluido: confirmar factura exportación · contado 43.990 € / financiado 37.490 € · FLEXICAR MADRID GRUPO · SAN SEBASTIAN DE LOS REYES","source":"AutoScout24.es"},{"name":"Volvo XC90 T8 Core AWD Aut.","url":"https://www.autoscout24.es/anuncios/volvo-xc90-t8-core-awd-aut-electro-gasolina-gris-cat_ma73mo18268-3e8a4f03-7909-4fb2-b3da-124c9332f930","year":2024,"km":22000,"price":48900,"total":51692.8,"notes":"360°, audio premium · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · BOXES TOPCARS · COLLADO VILLALBA.","source":"AutoScout24.es"},{"name":"Volvo XC60 2.0 T6 AWD Recharge Core Auto","url":"https://www.autoscout24.es/anuncios/volvo-xc60-2-0-t6-awd-recharge-core-auto-electro-gasolina-negro-cat_ma73mo19124-f75374e9-bf13-4ec9-adb7-0531c056a474","year":2024,"km":43000,"price":29990,"total":31931.85,"notes":"sin accidentes · IVA incluido: confirmar factura exportación · contado 29.990 € · GESTICAN AUTOMÓVILES TENERIFE · LAS CHAFIRAS","source":"AutoScout24.es"},{"name":"Volvo XC60 B4 Core AWD Aut.","url":"https://www.autoscout24.es/anuncios/volvo-xc60-b4-core-awd-aut-diesel-negro-cat_ma73mo19124-b9748c22-68ee-4480-badd-f93db1c68d3f","year":2022,"km":49081,"price":30990,"total":32982.85,"notes":"sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 30.990 € / financiado 27.490 € · MUY CAR MADRID - LEGANÉS · Leganés","source":"AutoScout24.es"},{"name":"BMW X5 xDrive 30dA","url":"https://www.autoscout24.es/anuncios/bmw-x5-xdrive-30da-diesel-gris-cat_ma13mo16406-cbbebb59-7208-47c1-bf67-23895e4b3387","year":2022,"km":44842,"price":52900,"total":55878.8,"notes":"asientos calef. · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 52.900 € / financiado 48.091 € · OCASIONPLUS LA MAQUINISTA II · SANT ANDREU","source":"AutoScout24.es"},{"name":"BMW X5 xDrive 45e xLine","url":"https://www.autoscout24.es/anuncios/bmw-x5-xdrive-45e-xline-electro-gasolina-negro-cat_ma13mo16406-32b3f49b-5cd0-4479-943a-76615b8cb6d9","year":2022,"km":45900,"price":47900,"total":50653.8,"notes":"HUD, aire · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 47.900 € · AUTOGALLERY PREMIUM · PINTO","source":"AutoScout24.es"},{"name":"BMW X6 xDrive 30dA","url":"https://www.autoscout24.es/anuncios/bmw-x6-xdrive-30da-diesel-negro-cat_ma13mo19110-cda7437a-32da-446a-81de-4c5d9b3a7c80","year":2022,"km":45000,"price":59900,"total":63193.8,"notes":"techo pano · sin accidentes · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · A-15 MOTOR · Noain","source":"AutoScout24.es"},{"name":"BMW X7 xDrive 40dA","url":"https://www.autoscout24.es/anuncios/bmw-x7-xdrive-40da-electro-diesel-cat_ma13mo75189-3c9831a0-2e6c-4aee-8e00-ba331e86af97","year":2022,"km":50365,"price":59990,"total":63287.85,"notes":"techo pano, HUD, 7 plazas · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · Málaga","source":"AutoScout24.es"},{"name":"Audi Q7 55 TFSIe quattro tiptronic","url":"https://www.autoscout24.es/anuncios/audi-q7-55-tfsie-quattro-tiptronic-electro-gasolina-azul-cat_ma9mo18683-51a7c3b5-873d-42a9-a76c-28106cb2e956","year":2021,"km":38400,"price":46990,"total":49702.85,"notes":"sin accidentes · IVA incluido: confirmar factura exportación · contado 46.990 € / financiado 45.990 € · AUTOMÓVILES FERCAN · EL ALAMO","source":"AutoScout24.es"},{"name":"Audi Q7 S line 45 TDI quattro 170 kW (231 CV) tiptronic","url":"https://www.autoscout24.es/anuncios/audi-q7-s-line-45-tdi-quattro-170-kw-231-cv-tiptronic-diesel-blanco-cat_ma9mo18683-e8cd8d08-612d-4cae-aeb9-72b118c721ea","year":2021,"km":53764,"price":46890,"total":49598.35,"notes":"360°, aire · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 46.890 € / financiado 42.627 € · AUTOS MOLIERE SEVILLA · ALCALA DE GUADAIRA","source":"AutoScout24.es"},{"name":"Audi Q8 TFSIe S line quattro tiptronic 290kW","url":"https://www.autoscout24.es/anuncios/audi-q8-tfsie-s-line-quattro-tiptronic-290kw-electro-gasolina-cat_ma9mo74734-4a354565-3554-4caf-9833-0d16f8479a7e","year":2023,"km":29000,"price":57900,"total":61103.8,"notes":"asientos calef., audio premium · sin accidentes · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · AC GROUP · Pozuelo de Alarcón","source":"AutoScout24.es"},{"name":"VW Touareg Todoterreno Automático de 5 Puertas","url":"https://www.autoscout24.es/anuncios/volkswagen-touareg-todoterreno-automatico-de-5-puertas-diesel-azul-cat_ma74mo18285-112e7fa6-3496-4cb5-8303-77d0a38412be","year":2023,"km":24500,"price":47900,"total":50653.8,"notes":"AHK, ACC · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 47.900 € · HOUSE OF CARS · CORNELLA DE LLOBREGAT","source":"AutoScout24.es"},{"name":"VW Touareg 3.0TDI V6 R-Line Tiptronic 4Motion 210kW","url":"https://www.autoscout24.es/anuncios/volkswagen-touareg-3-0tdi-v6-r-line-tiptronic-4motion-210kw-diesel-negro-cat_ma74mo18285-c0404429-f312-4ecf-bfbe-8b4cb35131f7","year":2022,"km":49965,"price":44990,"total":47612.85,"notes":"asientos calef., HUD, ACC · sin accidentes · IVA incluido: confirmar factura exportación · contado 44.990 € / financiado 39.990 € · MUY CAR MADRID - LEGANÉS · Leganés","source":"AutoScout24.es"},{"name":"VW Touareg 3.0TDI V6 Elegance Tiptronic 4M 170kW","url":"https://www.autoscout24.es/anuncios/volkswagen-touareg-3-0tdi-v6-elegance-tiptronic-4m-170kw-diesel-marron-cat_ma74mo18285-ee31307a-4154-4373-ab51-b8fb649209d1","year":2023,"km":42003,"price":44900,"total":47518.8,"notes":"asientos calef., ACC · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · JARMAUTO, concesionario oficial Volkswagen · RIVAS-VACIAMADRID","source":"AutoScout24.es"},{"name":"Lexus RX Executive","url":"https://www.autoscout24.es/anuncios/lexus-rx-450h-executive-electro-gasolina-gris-cat_ma43mo19238-5c628103-5a52-4fc2-947d-be937433dd99","year":2021,"km":56200,"price":43990,"total":46567.85,"notes":"techo pano, HUD · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 43.990 € / financiado 38.490 € · GRUPO FLEXICAR SEVILLA. · SEVILLA","source":"AutoScout24.es"},{"name":"Lexus RX Executive","url":"https://www.autoscout24.es/anuncios/lexus-rx-450h-executive-electro-gasolina-negro-cat_ma43mo19238-a132003e-703a-41e3-a2e4-4d2446bc23d1","year":2021,"km":50000,"price":43980,"total":46557.4,"notes":"techo pano, AHK, HUD · sin accidentes · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · The Garage Gallery · MADRID","source":"AutoScout24.es"},{"name":"Lexus RX L Business","url":"https://www.autoscout24.es/anuncios/lexus-rx-450h-l-business-electro-gasolina-blanco-cat_ma43mo19238-9b56c49f-ee5a-4706-afb9-6d929bebcb55","year":2022,"km":71200,"price":43019,"total":45553.16,"notes":"sin accidentes · IVA incluido: confirmar factura exportación · contado 43.019 € / financiado 42.019 € · LEXUS MADRID OCASION Y SEMINUEVOS · MADRID","source":"AutoScout24.es"},{"name":"Toyota Highlander 2.5 hybrid Luxury","url":"https://www.autoscout24.es/anuncios/toyota-highlander-2-5-hybrid-luxury-electro-gasolina-cat_ma70mo19305-9a41a865-cfca-450a-987d-6ea04849872b","year":2022,"km":51061,"price":57990,"total":61197.85,"notes":"360°, asientos calef. · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 57.990 € / financiado 56.990 € · KOBE MOTOR MAJADAHONDA · MAJADAHONDA","source":"AutoScout24.es"},{"name":"Toyota Highlander 2.5 Advance P. Met. Techo Panoramico","url":"https://www.autoscout24.es/anuncios/toyota-highlander-2-5-advance-p-met-techo-panoramico-electro-gasolina-rojo-cat_ma70mo19305-2d05fcea-3a87-4364-b07b-a45896bb30db","year":2022,"km":74318,"price":44990,"total":47612.85,"notes":"techo pano, ACC, 7 plazas · sin accidentes · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · CRESTANEVADA MURCIA · MURCIA","source":"AutoScout24.es"},{"name":"Mazda CX-80 3.3 e-SKYACTIV D MHEV 187 kW (254 CV) 8AT AWD Excl","url":"https://www.autoscout24.es/anuncios/mazda-cx-80-3-3-e-skyactiv-d-mhev-187-kw-254-cv-8at-awd-excl-electro-gasolina-gris-cat_ma46mo76737-7e56cf62-49fd-4fed-a956-8d338645e298","year":2026,"km":15,"price":48990,"total":51792.85,"notes":"asientos calef. · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 48.990 € / financiado 40.990 € · GRUPO MOTORALBA · ALBACETE","source":"AutoScout24.es"},{"name":"Mazda CX-80 2.5 E-SKYACTIV PHEV HOMURA AUTO AWD","url":"https://www.autoscout24.es/anuncios/mazda-cx-80-2-5-e-skyactiv-phev-homura-auto-awd-electro-gasolina-blanco-cat_ma46mo76737-995f93d5-b0c9-48f0-9c99-281a23021c4a","year":2026,"km":2917,"price":50990,"total":53876.85,"notes":"ACC · sin accidentes · IVA deducible según ficha · IVA incluido: confirmar factura exportación · contado 50.990 € / financiado 50.490 € · EASO CAR OCASION · DONOSTI","source":"AutoScout24.es"},{"name":"Porsche Cayenne Todoterreno 340cv Automático de 5 Puertas","url":"https://www.autoscout24.es/anuncios/porsche-cayenne-todoterreno-340cv-automatico-de-5-puertas-gasolina-gris-cat_ma57mo18284-40f082e1-edd0-49f6-a186-e24b5c443179","year":2021,"km":29000,"price":64900,"total":68418.8,"notes":"asientos calef., aire · sin accidentes · IVA incluido: confirmar factura exportación · precio publicado; confirmar contado/financiado · Purroy Motor · Tajonar","source":"AutoScout24.es"},{"name":"VOLVO XC90 2.0 B5 D AWD Momentum Pro Auto","url":"https://www.coches.net/volvo-xc90-20-b5-d-awd-momentum-pro-auto-5p-electrico-hibrido-2022-en-madrid-71803543-covo.aspx","year":2022,"km":32546,"price":41890,"total":44373.35,"notes":"HUD · 7 plazas · garantía 12 m · IVA incluido: confirmar contado/factura exportación · Ayvens Leganes · Madrid","source":"Coches.net"},{"name":"VOLVO XC90 2.0 B5 D AWD Plus Bright Auto","url":"https://www.coches.net/volvo-xc90-20-b5-d-awd-plus-bright-auto-5p-electrico-hibrido-2024-en-malaga-71663838-covo.aspx","year":2023,"km":40388,"price":43900,"total":46473.8,"notes":"7 plazas · garantía 12 m · IVA incluido: confirmar contado/factura exportación · Malagacarocasion.com · Málaga","source":"Coches.net"},{"name":"VOLVO XC90 2.0 T8 AWD RDesign Auto","url":"https://www.coches.net/volvo-xc90-20-t8-awd-rdesign-auto-5p-electrico-hibrido-2018-en-sta-c-tenerife-71996508-covo.aspx","year":2022,"km":38000,"price":44990,"total":47606.85,"notes":"7 plazas · garantía 12 m · IVA incluido: confirmar contado/factura exportación · Gestican Automóviles Tenerife · Sta. C. Tenerife","source":"Coches.net"},{"name":"VOLVO XC60 2.0 B4 D Momentum Auto","url":"https://www.coches.net/volvo-xc60-20-b4-d-momentum-auto-5p-electrico-hibrido-2022-en-alicante-72057937-covo.aspx","year":2022,"km":7468,"price":38900,"total":41248.8,"notes":"5 plazas · garantía 24 m · IVA incluido: confirmar contado/factura exportación · Wallscar Multimarca · Alicante","source":"Coches.net"},{"name":"VOLVO XC60 2.0 B5 G AWD Core Auto","url":"https://www.coches.net/volvo-xc60-20-b5-g-awd-core-auto-5p-electrico-hibrido-2025-en-madrid-72196007-covo.aspx","year":2025,"km":12809,"price":40900,"total":43338.8,"notes":"5 plazas · garantía 24 m · IVA incluido: confirmar contado/factura exportación · Battinver · Madrid","source":"Coches.net"},{"name":"VOLVO XC60 2.0 B4 D Core Auto","url":"https://www.coches.net/volvo-xc60-20-b4-d-core-auto-5p-electrico-hibrido-2024-en-toledo-72104796-covo.aspx","year":2024,"km":18762,"price":40500,"total":42920.8,"notes":"5 plazas · garantía 12 m · IVA incluido: confirmar contado/factura exportación · Grupo Viñaras Toledo · Toledo","source":"Coches.net"},{"name":"BMW X5 xDrive25d","url":"https://www.coches.net/bmw-x5-xdrive25d-5p-diesel-2022-en-madrid-72019223-covo.aspx","year":2022,"km":38000,"price":41900,"total":44383.8,"notes":"Diésel · 231 CV · VehiculosKm0.com · Madrid / Madrid Capital · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"BMW X5 xDrive45e","url":"https://www.coches.net/bmw-x5-xdrive45e-5p-electrico-hibrido-2021-en-zaragoza-72122088-covo.aspx","year":2021,"km":68000,"price":40500,"total":42914.8,"notes":"Híbrido enchufable · 394 CV · Zaragoza / Zaragoza Capital · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"AUDI Q8 55 TFSIe quattro tiptronic","url":"https://www.coches.net/audi-q8-55-tfsie-280kw-381cv-quattro-tiptronic-5p-electrico-hibrido-2023-en-almeria-72203841-covo.aspx","year":2022,"km":46000,"price":46900,"total":49602.8,"notes":"Híbrido enchufable · 381 CV · PREMIUM CARS VERA · Almería / Cuevas del Almanzora · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"LEXUS RX 450h Executive","url":"https://www.coches.net/lexus-rx-450h-executive-5p-electrico-hibrido-2021-en-alicante-72216128-covo.aspx","year":2021,"km":22331,"price":47990,"total":50743.85,"notes":"Híbrido · 313 CV · Medimotors Premium · Alicante / Alicante / Alacant · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"TOYOTA Highlander Highlander Advance","url":"https://www.coches.net/toyota-highlander-highlander-advance-5p-electrico-hibrido-2023-en-alicante-72233902-covo.aspx","year":2023,"km":31000,"price":45490,"total":48131.35,"notes":"Híbrido · 246 CV · Medimotors Premium · Alicante / Alicante / Alacant · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"TOYOTA Highlander 2.5 Advance P. Especial","url":"https://www.coches.net/toyota-highlander-25-advance-p-especial-5p-electrico-hibrido-2022-en-sevilla-72076927-covo.aspx","year":2021,"km":58813,"price":39990,"total":42383.85,"notes":"Híbrido · 246 CV · Dosauto Garantía · Sevilla · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"MAZDA CX-80 eSKYACTIV D MHEV AWD Homura","url":"https://www.coches.net/mazda-cx-80-eskyactiv-d-mhev-187kw-awd-homura-5p-electrico-hibrido-2024-en-madrid-72209881-covo.aspx","year":2025,"km":31000,"price":42790,"total":45313.85,"notes":"Híbrido · 254 CV · Auto DMD Care · Madrid / Madrid Capital · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"MAZDA CX-80 eSKYACTIV D MHEV AWD Takumi Plus","url":"https://www.coches.net/mazda-cx-80-eskyactiv-d-mhev-187kw-awd-takumi-plus-5p-electrico-hibrido-2024-en-madrid-71833617-covo.aspx","year":2024,"km":39000,"price":45990,"total":48657.85,"notes":"Híbrido · 254 CV · Daytona GT · Madrid / Madrid Capital · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"BMW X6 xDrive30d","url":"https://www.coches.net/bmw-x6-xdrive30d-5p-electrico-hibrido-2022-en-madrid-72162405-covo.aspx","year":2022,"km":32000,"price":56900,"total":60058.8,"notes":"Híbrido · 286 CV · Car Center Madrid · Madrid / Madrid Capital · Coches.net · precio portal; confirmar contado/IVA y equipamiento","source":"Coches.net"},{"name":"Volvo XC90 2.0 T8 Recharge Twin Engine Core AWD","url":"https://es.wallapop.com/item/volvo-xc90-2-0-t8-recharge-twin-engine-core-awd-1334884673","year":2024,"km":38735,"price":45990,"total":48651.85,"notes":"7 plazas · profesional · Car10 A. · Car10 A. · contado 45.990 € / financiado 42.990 € · IVA incluido: confirmar exportación","source":"Wallapop"},{"name":"Volvo XC90 2.0 T8 AWD Core Recharge Auto","url":"https://es.wallapop.com/item/volvo-xc90-2-0-t8-awd-core-recharge-auto-1334838604","year":2024,"km":63525,"price":44990,"total":47606.85,"notes":"7 plazas · profesional · Car10 .. · Car10 .. · contado 44.990 € / financiado 41.990 € · IVA incluido: confirmar exportación","source":"Wallapop"},{"name":"Volvo XC90 2.0 B5 D AWD Core Auto","url":"https://es.wallapop.com/item/volvo-xc90-2-0-b5-d-awd-core-auto-1335747352","year":2024,"km":45800,"price":47990,"total":50747.85,"notes":"profesional · FLEXICAR L. · FLEXICAR L. · contado 47.990 € / financiado 42.990 € · IVA incluido: confirmar exportación","source":"Wallapop"},{"name":"Toyota Highlander 2023","url":"https://es.wallapop.com/item/toyota-highlander-2023-1327546968","year":2023,"km":28236,"price":36000,"total":38214.3,"notes":"7 plazas · particular (Rogelio B.) · Highlander Luxury Hybrid AWD, 28.236 km, 2 dueños, origen alemán, cuero, sin accidentes; precio muy bajo para el mercado: verificar estado y titularidad · IVA incluido: confirmar exportación","source":"Wallapop"},{"name":"Toyota Highlander bluemarvel Lujo","url":"https://es.wallapop.com/item/toyota-highlander-bluemarvel-lujo-1273175299","year":2023,"km":63100,"price":35150,"total":37326.05,"notes":"particular · Rinna L. · Rinna L. · precio publicado; confirmar contado/financiado · IVA incluido: confirmar exportación","source":"Wallapop"},{"name":"Volvo XC90 2.0 T8 AWD Plus Dark Recharge (455 CV)","url":"https://www.milanuncios.com/volvo-de-segunda-mano/volvo-xc90-2-0-t8-awd-plus-dark-recharge-625774948.htm","year":2022,"km":53547,"price":39985,"total":42376.63,"notes":"garantía 12 meses (1 año) · contado 39.985 € / financiado 37.985 € · IVA incluido: confirmar exportación · Canarias: confirmar IGIC/transporte","source":"Milanuncios"},{"name":"Volvo XC90 2.0 T8 AWD Recharge RDesign (390 CV)","url":"https://www.milanuncios.com/volvo-de-segunda-mano/volvo-xc90-2-0-t8-awd-recharge-rdesign-a-628067477.htm","year":2021,"km":76000,"price":46500,"total":49184.8,"notes":"asientos calef., audio premium · garantía 12 meses (1 año) · contado 46.500 € / financiado 44.500 € · Vitoria/Gasteiz · IVA incluido: confirmar exportación · PHEV 390 CV (generación anterior, no ERAD3)","source":"Milanuncios"},{"name":"Volvo XC90 2.0 B5 D AWD Inscription","url":"https://www.milanuncios.com/volvo-de-segunda-mano/volvo-xc90-2-0-b5-d-awd-inscription-auto-626290224.htm","year":2022,"km":42000,"price":44900,"total":47518.8,"notes":"7 plazas · garantía 12 meses (1 año) · contado 44.900 € · Petrel/Petrer · IVA incluido: confirmar exportación","source":"Milanuncios"},{"name":"Volkswagen Touareg eHybrid Atmos 3.0 V6","url":"https://www.milanuncios.com/volkswagen-de-segunda-mano/volkswagen-touareg-ehybrid-atmos-3-0-v6-618890646.htm","year":2023,"km":39443,"price":48990,"total":51792.85,"notes":"garantía 12 meses (1 año) · contado 48.990 € · Mollet del Valles · IVA incluido: confirmar exportación","source":"Milanuncios"},{"name":"Audi Q7 Black line 50 TDI","url":"https://www.milanuncios.com/audi-de-segunda-mano/audi-q7-black-line-50-tdi-210kw-286cv-q-616766101.htm","year":2021,"km":56557,"price":52990,"total":55972.85,"notes":"garantía 12 meses (1 año) · contado 52.990 € / financiado 52.500 € · IVA incluido: confirmar exportación","source":"Milanuncios"}];
+  var NEW_ES = NEW_ES_RAW.filter(function (r) { return !/T8|Recharge/i.test(r.name); });
+  var EXTRA = [{
+    name: 'BMW X5 xDrive30d M Sport', url: 'https://www.autoscout24.de/angebote/bmw-x5-xdrive30d-m-sport-acc-360-kamera-diesel-weiss-cat_ma13gr16406ge84va3223mt353tr480005-9ac87d8e-d9f0-470d-a459-0a08b22fa953',
+    year: 2022, km: 77604, total: 45375.51, source: 'Referencia Alemania',
+    notes: '360° y asientos calefactables del. y tras. · IVA no deducible (bruto 42.849 €) · sin accidentes · 77.604 km · confirmar contado/IVA'
+  }];
+  var master = [];
+  function clean(s) { return (s || '').replace(/\s+/g, ' ').trim(); }
+  function modelKey(text) {
+    var t = text || '';
+    if (/XC ?90\b/i.test(t)) return 'Volvo XC90';
+    if (/XC ?60\b/i.test(t)) return 'Volvo XC60';
+    if (/\bQ7\b/i.test(t)) return 'Audi Q7';
+    if (/\bQ8\b/i.test(t)) return 'Audi Q8';
+    if (/\bX5\b/i.test(t)) return 'BMW X5';
+    if (/\bX6\b/i.test(t)) return 'BMW X6';
+    if (/\bX7\b/i.test(t)) return 'BMW X7';
+    if (/Touareg/i.test(t)) return 'Volkswagen Touareg';
+    if (/\bRX\b|RX ?450|RX ?500/i.test(t)) return 'Lexus RX';
+    if (/Highlander/i.test(t)) return 'Toyota Highlander';
+    if (/CX-?80/i.test(t)) return 'Mazda CX-80';
+    if (/GV80/i.test(t)) return 'Genesis GV80';
+    if (/Cayenne/i.test(t)) return 'Porsche Cayenne';
+    return null;
+  }
+  function parsePrice(txt) {
+    var m = String(txt || '').match(/([\d\.]+(?:,\d{1,2})?)\s*€/);
+    if (!m) return null;
+    var n = parseFloat(m[1].replace(/\./g, '').replace(',', '.'));
+    return isFinite(n) && n > 4000 ? n : null;
+  }
+  function addRow(r) {
+    if (!r.title || !r.url || !isFinite(r.price) || !isFinite(r.km) || !r.year) return;
+    var mk = modelKey(r.title + ' ' + (r.modelKeyHint || '')) || r.modelKey || r.title.split(' ').slice(0,2).join(' ');
+    r.modelKey = mk;
+    for (var i = 0; i < master.length; i++) {
+      var e = master[i];
+      if (e.modelKey === mk && e.year === r.year && Math.abs(e.km - r.km) <= 60 && Math.abs(e.price - r.price) <= Math.max(600, r.price * 0.03)) {
+        if ((r.notes || '').length > (e.notes || '').length) { e.notes = r.notes; e.url = r.url; e.title = r.title; e.source = r.source; }
+        return;
+      }
+    }
+    master.push(r);
+  }
+  var KNOWN_SECTION = {
+    'Ranking SUV grandes': 'Ranking general',
+    'Mejores unidades por modelo': 'Mejor por modelo',
+    'SUV medianos': 'Volvo XC60',
+    'Opciones baratas de 2020': 'Opciones 2020',
+    'Más B5 diésel': 'Más B5 diésel',
+    'Ranking Volvo XC90': 'Ranking fiabilidad XC90',
+    'Accesorios XC90': 'Accesorios XC90',
+    'Lexus y otras alternativas': 'Alternativas'
+  };
+  function sectionLabel(tr) {
+    var sec = tr.closest('section');
+    var h = sec ? (sec.querySelector('h2') ? sec.querySelector('h2').textContent : '') : '';
+    h = clean(h);
+    if (/¿Hay Audi o BMW/i.test(h)) return null;
+    for (var k in KNOWN_SECTION) if (h.indexOf(k) === 0 || h.indexOf(k) >= 0) return KNOWN_SECTION[k];
+    return h ? h.slice(0, 30) : 'General';
+  }
+  var tables = Array.prototype.slice.call(document.querySelectorAll('main table'));
+  tables.forEach(function (table) {
+    if (table.id === 'master-table') return;
+    var rows = table.querySelectorAll('tbody tr');
+    Array.prototype.forEach.call(rows, function (tr) {
+      if (tr.closest('#master-table')) return;
+      var secLabel = sectionLabel(tr);
+      if (secLabel === null) return;
+      var link = null;
+      var links = tr.querySelectorAll('a[href]');
+      for (var li = 0; li < links.length; li++) {
+        var h = links[li].getAttribute('href') || '';
+        if (/^https?:/i.test(h)) { link = links[li]; break; }
+      }
+      if (!link) return;
+      var txt = clean(tr.innerText);
+      var yearM = txt.match(/(\d{1,2})\/(\d{4})/) || txt.match(/\b(20\d{2})\b/);
+      var year = yearM ? (/^\d{4}$/.test(yearM[1]) ? Number(yearM[1]) : Number(yearM[2])) : null;
+      var kmM = txt.match(/([\d\.]+)\s*km/i);
+      if (!year || !kmM) return;
+      var km = Number(kmM[1].replace(/\./g, ''));
+      if (!isFinite(km) || km <= 0 || km > 400000) return;
+      var price = null;
+      var priceTds = [];
+      var cells = Array.prototype.slice.call(tr.cells);
+      cells.forEach(function (td, idx) {
+        var strongs = td.querySelectorAll('strong');
+        for (var si = 0; si < strongs.length; si++) {
+          var p = parsePrice(strongs[si].textContent);
+          if (p !== null) { price = p; priceTds.push(idx); break; }
+        }
+      });
+      if (price === null) return;
+      var carIdx = cells.findIndex(function (td) { return !!td.querySelector('a[href]'); });
+      var yearIdx = cells.findIndex(function (td) { return /\d{1,2}\/\d{4}|20\d{2}/.test(td.innerText) && /km/i.test(td.innerText); });
+      var priceIdx = priceTds[0];
+      var rankIdx = cells.findIndex(function (td) { return /rank/.test(td.className) || (td.cellIndex === 0 && /^\d+$/.test(clean(td.innerText))); });
+      var noteParts = [];
+      cells.forEach(function (td, idx) {
+        if (idx === carIdx || idx === yearIdx || idx === priceIdx || idx === rankIdx) return;
+        var t = clean(td.innerText);
+        if (t) noteParts.push(t);
+      });
+      var linkText = clean(link.innerText);
+      var mk = modelKey(txt) || modelKey(linkText);
+      var title = linkText || mk || txt.slice(0, 60);
+      if (mk) {
+        if (/^XC\d/i.test(title)) title = 'Volvo ' + title;
+        else if (title.toLowerCase().indexOf(mk.toLowerCase()) === -1) title = mk + ' ' + title;
+      }
+      if (/T8|Recharge/i.test(title)) return;
+      addRow({ title: title, url: link.href, year: year, km: km, price: price, notes: noteParts.join(' · ').slice(0, 240), source: secLabel });
+    });
+  });
+  NEW_ES.forEach(function (r) {
+    addRow({ title: r.name, url: r.url, year: r.year, km: r.km, price: r.total, notes: r.notes, source: r.source });
+  });
+  EXTRA.forEach(function (r) { addRow(r); });
+  master.sort(function (a, b) { return a.price - b.price || a.km - b.km; });
+  var body = document.getElementById('master-body');
+  var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); };
+  var fmt = function (n) { return Number(n).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+  var fmtInt = function (n) { return Number(n).toLocaleString('es-ES'); };
+  body.innerHTML = master.map(function (r, i) {
+    return '<tr data-price="' + r.price + '" data-km="' + r.km + '"><td class="num">' + (i + 1) + '</td><td><a class="ext" href="' + esc(r.url) + '" target="_blank" rel="noopener"><strong>' + esc(r.title) + '</strong></a><div class="muted small">' + esc(r.source) + '</div></td><td class="num">' + r.year + '<div class="muted small">' + fmtInt(r.km) + ' km</div></td><td class="num"><strong>' + fmt(r.price) + ' €</strong></td><td class="small">' + esc(r.notes) + '</td></tr>';
+  }).join('');
+  var prices = master.map(function (r) { return r.price; });
+  var kms = master.map(function (r) { return r.km; });
+  var pMax = Math.ceil(Math.max.apply(null, prices) / 500) * 500;
+  var pMin = Math.floor(Math.min.apply(null, prices) / 500) * 500;
+  var kMax = Math.ceil(Math.max.apply(null, kms) / 5000) * 5000;
+  var priceRange = document.getElementById('price-range');
+  var priceNum = document.getElementById('price-max');
+  var kmRange = document.getElementById('km-range');
+  var kmNum = document.getElementById('km-max');
+  var summary = document.getElementById('price-summary');
+  var empty = document.getElementById('master-empty');
+  var state = { p: pMax, k: 80000 };
+  priceRange.min = pMin; priceRange.max = pMax; priceRange.step = 500; priceRange.value = pMax;
+  priceNum.min = pMin; priceNum.max = pMax; priceNum.step = 500; priceNum.value = pMax;
+  kmRange.min = 0; kmRange.max = kMax; kmRange.step = 1000; kmRange.value = Math.min(80000, kMax);
+  kmNum.min = 0; kmNum.max = kMax; kmNum.step = 1000; kmNum.value = Math.min(80000, kMax);
+  function fmtShort(n) { return Number(n).toLocaleString('es-ES'); }
+  function apply() {
+    var vis = 0;
+    var trs = body.querySelectorAll('tr');
+    for (var i = 0; i < trs.length; i++) {
+      var p = Number(trs[i].getAttribute('data-price'));
+      var k = Number(trs[i].getAttribute('data-km'));
+      var show = p <= state.p + 0.004 && k <= state.k + 0.004;
+      trs[i].hidden = !show;
+      if (show) vis++;
+    }
+    empty.hidden = vis > 0;
+    summary.textContent = 'Mostrando ' + vis + ' de ' + master.length + ' coches · precio ≤ ' + fmtShort(state.p) + ' € · km ≤ ' + fmtShort(state.k) + (state.k > 80000 ? ' (incluye >80.000 km)' : '');
+  }
+  priceRange.addEventListener('input', function () { state.p = Math.max(pMin, Math.min(pMax, Number(priceRange.value) || pMax)); priceNum.value = state.p; apply(); });
+  priceNum.addEventListener('input', function () { if (priceNum.value === '') return; var v = Number(priceNum.value); if (!isFinite(v)) return; state.p = Math.max(pMin, Math.min(pMax, v)); priceRange.value = state.p; apply(); });
+  priceNum.addEventListener('change', function () { var v = Number(priceNum.value); state.p = isFinite(v) ? Math.max(pMin, Math.min(pMax, v)) : pMax; priceNum.value = state.p; priceRange.value = state.p; apply(); });
+  kmRange.addEventListener('input', function () { state.k = Math.max(0, Math.min(kMax, Number(kmRange.value) || kMax)); kmNum.value = state.k; apply(); });
+  kmNum.addEventListener('input', function () { if (kmNum.value === '') return; var v = Number(kmNum.value); if (!isFinite(v)) return; state.k = Math.max(0, Math.min(kMax, v)); kmRange.value = state.k; apply(); });
+  kmNum.addEventListener('change', function () { var v = Number(kmNum.value); state.k = isFinite(v) ? Math.max(0, Math.min(kMax, v)) : kMax; kmNum.value = state.k; kmRange.value = state.k; apply(); });
+  document.getElementById('global-reset').addEventListener('click', function () { state.p = pMax; state.k = kMax; priceNum.value = pMax; priceRange.value = pMax; kmNum.value = kMax; kmRange.value = kMax; apply(); });
+  apply();
+})();
+</script>
+</body>
+</html>
